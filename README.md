@@ -2,6 +2,10 @@
 
 课程项目《机器学习项目实战》实践指南（一）的开题阶段代码仓库。
 
+- 仓库地址：https://github.com/q0w1ertyuiop/ml-issue-triage
+- 作者：王正（2415070120）
+- 提交材料：`docs/开题报告_开源社区Issue智能分诊.docx`、`docs/proposal/proposal.html`
+
 目标：给定一个开源仓库中用户提交的 issue 标题与正文，预测它属于哪一类问题
 （bug / feature / docs / performance / maintenance），并进一步研究该分类器能否从
 一个仓库迁移到另一个仓库、从 issue 迁移到 Stack Overflow 提问。
