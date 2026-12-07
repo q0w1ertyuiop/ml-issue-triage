@@ -1,0 +1,20 @@
+field,dtype,description
+repo,str,所属仓库，如 pandas-dev/pandas
+number,int,GitHub issue 编号（与 repo 联合主键）
+title,str,issue 标题，短文本特征
+body,str,issue 正文，缺失已填 (no body)
+labels_list,list,原始 label 列表
+n_labels,int,label 数量
+state,str,open / closed
+comments,int,评论数（活跃度特征）
+created_at,datetime,创建时间，用于时间切分
+updated_at,datetime,最近更新时间
+keyword,str,映射到 stackexchange tag / hackernews query 的关键词
+month,str,created_at 的年月，用于 join 跨源热度
+so_n_questions,int,同月同关键词在 StackExchange 的提问数
+so_total_answers,int,同月 StackExchange 总回答数
+so_total_views,int,同月 StackExchange 总浏览数
+hn_n_stories,int,同月同关键词在 HackerNews 的故事数
+hn_total_points,int,同月 HackerNews 总 points
+hn_total_comments,int,同月 HackerNews 总评论数
+type,str,【目标变量】bug / performance / docs / feature / maintenance

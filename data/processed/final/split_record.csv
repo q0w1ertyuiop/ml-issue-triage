@@ -1,0 +1,4 @@
+split,rows,start,end,type_dist
+train,1056,2024-01-01,2024-08-04,"{'bug': 291, 'docs': 211, 'feature': 207, 'performance': 194, 'maintenance': 153}"
+val,352,2024-08-04,2024-10-19,"{'bug': 112, 'docs': 78, 'feature': 71, 'maintenance': 51, 'performance': 40}"
+test,352,2024-10-19,2024-12-26,"{'bug': 92, 'performance': 72, 'docs': 68, 'feature': 63, 'maintenance': 57}"
