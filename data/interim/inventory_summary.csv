@@ -1,0 +1,4 @@
+source,rows,cols,fields,time_range
+github_issues.jsonl,2000,15,"source, repo, number, title, body, labels, state, state_reason, created_at, closed_at, updated_at, comments, is_pull_request, author_association, url",2024-01-01 ~ 2024-12-26
+stackexchange_questions.jsonl,1500,13,"source, tag, question_id, title, body, tags, score, view_count, answer_count, is_answered, accepted_answer_id, creation_date, link",2024-01-01 ~ 2024-12-26
+hackernews_stories.jsonl,773,9,"source, query, object_id, title, created_at, points, num_comments, url, hn_url",2019-01-02 ~ 2026-11-26
