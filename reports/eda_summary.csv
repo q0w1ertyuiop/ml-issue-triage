@@ -1,0 +1,7 @@
+question,finding
+Q1 type 分布,"共 1760 条有 label 的 issue, 5 类分布: {'bug': 495, 'docs': 357, 'feature': 341, 'performance': 306, 'maintenance': 261}; 占比最高类 = bug (28.1%)"
+Q2 repo 差异,"最多问题仓库 numpy/numpy(421), open 率范围 27.3%~29.3%"
+Q3 评论-状态,"closed 中位评论=8, open 中位=7"
+Q4 标题长度,"mean=25, p95=34"
+Q5 时间趋势,峰值月份 2024-01 = 187 条; 时间范围 2024-01 ~ 2024-12
+Q6 跨源相关性,"SO 月度提问数 vs GitHub issue 数, 相关系数 r = 0.11"
