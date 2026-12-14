@@ -95,3 +95,48 @@ python src/baseline_check.py
 | `created_at` / `closed_at` / `resolution_days` | 创建、关闭时间与处理时长 |
 | `comments` | 评论数 |
 | `has_code` / `has_checkbox` / `has_traceback` | 模板化、含代码、含报错栈等结构信号 |
+
+
+---
+
+## 指南三 · 建模实验（本次新增）
+
+在指南二数据集（data/processed/final/{train,val,test}.csv，时间切分 6:2:2）基础上完成模型训练、比较、改进与最终测试。
+
+### 新增文件
+
+| 路径 | 说明 |
+| --- | --- |
+| src/06_modeling.py | 建模主脚本（9 个步骤一次跑完） |
+| models/final_model.joblib | 入选模型（LogisticRegression + TF-IDF） |
+| 
+eports/results/all_results.csv | 全部实验结果汇总 |
+| 
+eports/results/predictions_val.csv | 验证集逐样本预测 |
+| 
+eports/results/step5_case_analysis.csv | 代表性案例 |
+| 
+eports/results/step7_stability.csv | 稳定性检验 |
+| 
+eports/results/step8_class_report.csv | 最终测试逐类报告 |
+| 
+eports/建模实验报告_开源Issue智能分诊.docx | 建模实验报告 |
+
+### 复现
+
+\\ash
+pip install -r requirements.txt   # 需 scikit-learn, pandas, numpy, joblib
+python src/06_modeling.py
+\
+### 最终结果
+
+- 任务：issue 五分类（bug / feature / docs / performance / maintenance）
+- 输入：issue 标题 + TF-IDF(1~2)（经探查正文为模板化占位文本，无类别信号）
+- 参照方法：多数类基线（Acc=0.3182, Macro-F1=0.0966）
+- 比较 6 种 ML 方法（默认参数），并对 LinearSVC / LogisticRegression 调参
+- 入选模型：LogisticRegression(C=0.3, class_weight=balanced)
+- 最终测试（预留 test 集）：**Accuracy = 0.2131，Macro-F1 = 0.1964**
+
+### 局限
+
+本数据集正文为模板化占位文本，模型主要依赖标题，绝对准确率仅略高于随机猜测（20%）。后续改进方向：恢复完整正文、引入结构化特征（实验证明可把 Macro-F1 提升至 0.23）、在真实 issue 上重训。详见建模实验报告。

@@ -1,0 +1,353 @@
+repo,number,title,true,pred,correct
+scikit-learn/scikit-learn,68703,Fix typo in docs,feature,feature,True
+requests/requests,68685,CI failure on Windows,docs,bug,False
+numpy/numpy,69297,Unexpected scale behavior with NaN,bug,docs,False
+matplotlib/matplotlib,68443,Crash in scatter when passing None,docs,docs,True
+requests/requests,68662,Optimize concat for groupby,docs,docs,True
+numpy/numpy,68491,Docstring missing for read_csv,maintenance,bug,False
+numpy/numpy,68190,Support for cluster in new API,bug,bug,True
+numpy/numpy,68992,Unexpected parse behavior with NaN,feature,maintenance,False
+numpy/numpy,68956,Add parameter to merge,feature,bug,False
+pandas-dev/pandas,68473,load uses too much memory,maintenance,bug,False
+matplotlib/matplotlib,69992,Memory leak in scatter,feature,performance,False
+numpy/numpy,69391,Add parameter to plot,bug,feature,False
+scikit-learn/scikit-learn,68885,Crash in fit when passing None,performance,feature,False
+scikit-learn/scikit-learn,68496,TypeError in concat,feature,docs,False
+scikit-learn/scikit-learn,68504,Support for cluster in new API,docs,bug,False
+pandas-dev/pandas,68221,Crash in transform when passing None,maintenance,bug,False
+numpy/numpy,69208,Optimize heatmap for groupby,performance,docs,False
+matplotlib/matplotlib,69319,Tutorial example outdated,feature,bug,False
+pandas-dev/pandas,68542,Add parameter to plot,feature,feature,True
+matplotlib/matplotlib,69003,concat uses too much memory,docs,maintenance,False
+scikit-learn/scikit-learn,68004,Add parameter to fit,docs,docs,True
+matplotlib/matplotlib,69070,Add parameter to merge,bug,bug,True
+requests/requests,68377,scatter uses too much memory,docs,performance,False
+numpy/numpy,68392,Docstring missing for transform,feature,maintenance,False
+scikit-learn/scikit-learn,69363,Regression in heatmap since 1.0,performance,bug,False
+numpy/numpy,69316,Regression in parse since 1.0,feature,maintenance,False
+scikit-learn/scikit-learn,69439,Add parameter to parse,docs,docs,True
+pandas-dev/pandas,68783,Crash in scale when passing None,maintenance,docs,False
+requests/requests,69311,TypeError in scale,bug,maintenance,False
+matplotlib/matplotlib,68902,Unexpected scatter behavior with NaN,docs,performance,False
+pandas-dev/pandas,69655,Refactor save internals,feature,bug,False
+numpy/numpy,69551,Memory leak in normalize,docs,bug,False
+numpy/numpy,68429,Fix typo in docs,bug,feature,False
+requests/requests,69918,Update dependency,bug,bug,True
+requests/requests,68977,Update dependency,feature,bug,False
+requests/requests,68840,Docstring missing for normalize,docs,performance,False
+numpy/numpy,69124,Update dependency,maintenance,bug,False
+numpy/numpy,68001,TypeError in scatter,bug,feature,False
+scikit-learn/scikit-learn,69567,Unexpected concat behavior with NaN,docs,docs,True
+scikit-learn/scikit-learn,69289,Update dependency,bug,bug,True
+matplotlib/matplotlib,68769,Tutorial example outdated,docs,bug,False
+pandas-dev/pandas,69848,Crash in heatmap when passing None,feature,maintenance,False
+scikit-learn/scikit-learn,68305,Tutorial example outdated,bug,bug,True
+numpy/numpy,69320,TypeError in cluster,feature,docs,False
+pandas-dev/pandas,69490,normalize is slow on large data,feature,bug,False
+requests/requests,69628,scale uses too much memory,bug,bug,True
+numpy/numpy,69815,TypeError in read_csv,docs,maintenance,False
+matplotlib/matplotlib,68136,read_csv is slow on large data,docs,bug,False
+pandas-dev/pandas,68825,scale uses too much memory,bug,bug,True
+numpy/numpy,68696,RFC: scale API redesign,bug,bug,True
+pandas-dev/pandas,68307,Optimize scatter for groupby,performance,bug,False
+requests/requests,68451,Update dependency,bug,bug,True
+scikit-learn/scikit-learn,68006,Tutorial example outdated,bug,bug,True
+numpy/numpy,68076,Unexpected read_csv behavior with NaN,feature,bug,False
+numpy/numpy,69444,Memory leak in save,docs,feature,False
+pandas-dev/pandas,68549,Update dependency,docs,bug,False
+scikit-learn/scikit-learn,69616,Memory leak in plot,feature,bug,False
+matplotlib/matplotlib,68890,save uses too much memory,bug,docs,False
+matplotlib/matplotlib,68676,Update dependency,feature,bug,False
+pandas-dev/pandas,69623,Docstring missing for cluster,docs,feature,False
+matplotlib/matplotlib,68107,Docstring missing for save,maintenance,docs,False
+numpy/numpy,69247,Fix typo in docs,bug,feature,False
+requests/requests,69277,Tutorial example outdated,feature,bug,False
+matplotlib/matplotlib,68742,TypeError in heatmap,bug,bug,True
+matplotlib/matplotlib,69334,Docstring missing for merge,bug,feature,False
+requests/requests,68387,Update dependency,bug,bug,True
+requests/requests,69539,Memory leak in cluster,feature,feature,True
+pandas-dev/pandas,69044,CI failure on Windows,docs,bug,False
+pandas-dev/pandas,69236,Docstring missing for heatmap,bug,bug,True
+matplotlib/matplotlib,68876,Memory leak in merge,feature,bug,False
+scikit-learn/scikit-learn,68624,Update dependency,docs,bug,False
+numpy/numpy,68262,Regression in save since 1.0,maintenance,bug,False
+numpy/numpy,69646,Update dependency,bug,bug,True
+matplotlib/matplotlib,69906,Unexpected read_csv behavior with NaN,feature,bug,False
+scikit-learn/scikit-learn,68516,Add parameter to plot,bug,feature,False
+requests/requests,69069,CI failure on Windows,docs,bug,False
+numpy/numpy,69325,Unexpected cluster behavior with NaN,docs,bug,False
+numpy/numpy,68590,Refactor load internals,bug,docs,False
+scikit-learn/scikit-learn,69181,Support for scale in new API,feature,docs,False
+scikit-learn/scikit-learn,69413,Optimize normalize for groupby,bug,bug,True
+numpy/numpy,68701,Fix typo in docs,docs,feature,False
+numpy/numpy,69790,TypeError in plot,feature,bug,False
+numpy/numpy,69231,Fix typo in docs,docs,feature,False
+matplotlib/matplotlib,68139,CI failure on Windows,bug,bug,True
+pandas-dev/pandas,69762,RFC: fit API redesign,docs,bug,False
+numpy/numpy,69295,Add parameter to scatter,feature,feature,True
+matplotlib/matplotlib,69157,Add parameter to save,maintenance,bug,False
+requests/requests,69230,Add parameter to groupby,docs,bug,False
+numpy/numpy,69761,Fix typo in docs,docs,feature,False
+requests/requests,69817,normalize is slow on large data,bug,bug,True
+scikit-learn/scikit-learn,69093,Memory leak in merge,docs,bug,False
+pandas-dev/pandas,68099,Regression in read_csv since 1.0,feature,bug,False
+pandas-dev/pandas,69227,save is slow on large data,maintenance,bug,False
+pandas-dev/pandas,68464,CI failure on Windows,maintenance,bug,False
+requests/requests,69772,Memory leak in fit,bug,docs,False
+pandas-dev/pandas,69226,Crash in parse when passing None,feature,docs,False
+scikit-learn/scikit-learn,69329,Optimize plot for groupby,bug,bug,True
+matplotlib/matplotlib,68102,RFC: normalize API redesign,bug,bug,True
+requests/requests,68079,TypeError in fit,feature,bug,False
+numpy/numpy,68892,Unexpected save behavior with NaN,maintenance,bug,False
+numpy/numpy,69907,Update dependency,docs,bug,False
+requests/requests,69366,Refactor heatmap internals,docs,bug,False
+requests/requests,68020,Support for scatter in new API,bug,feature,False
+scikit-learn/scikit-learn,69089,Optimize save for groupby,bug,performance,False
+requests/requests,68256,merge is slow on large data,feature,bug,False
+pandas-dev/pandas,68665,merge uses too much memory,feature,feature,True
+pandas-dev/pandas,68610,Support for load in new API,maintenance,maintenance,True
+requests/requests,68520,Support for transform in new API,bug,bug,True
+scikit-learn/scikit-learn,69937,Tutorial example outdated,bug,bug,True
+numpy/numpy,68965,Crash in groupby when passing None,docs,bug,False
+matplotlib/matplotlib,68372,Memory leak in groupby,performance,feature,False
+scikit-learn/scikit-learn,68845,Memory leak in concat,docs,bug,False
+requests/requests,68843,RFC: concat API redesign,docs,docs,True
+matplotlib/matplotlib,68916,Crash in load when passing None,bug,performance,False
+numpy/numpy,69592,CI failure on Windows,bug,bug,True
+matplotlib/matplotlib,69008,CI failure on Windows,maintenance,bug,False
+matplotlib/matplotlib,69941,TypeError in concat,maintenance,docs,False
+matplotlib/matplotlib,69035,CI failure on Windows,bug,bug,True
+matplotlib/matplotlib,68904,Crash in scatter when passing None,maintenance,docs,False
+numpy/numpy,69472,Optimize scatter for groupby,feature,bug,False
+matplotlib/matplotlib,69459,Add parameter to read_csv,docs,performance,False
+matplotlib/matplotlib,68084,CI failure on Windows,docs,bug,False
+requests/requests,69384,Optimize transform for groupby,bug,bug,True
+matplotlib/matplotlib,69399,Fix typo in docs,feature,feature,True
+numpy/numpy,69291,Fix typo in docs,docs,feature,False
+scikit-learn/scikit-learn,69113,Add parameter to merge,feature,bug,False
+pandas-dev/pandas,69813,Tutorial example outdated,feature,bug,False
+pandas-dev/pandas,68532,Docstring missing for load,maintenance,performance,False
+matplotlib/matplotlib,69563,parse is slow on large data,performance,maintenance,False
+pandas-dev/pandas,69195,Optimize plot for groupby,docs,bug,False
+scikit-learn/scikit-learn,68205,Regression in scatter since 1.0,performance,bug,False
+pandas-dev/pandas,69796,TypeError in parse,bug,performance,False
+requests/requests,68112,Docstring missing for parse,bug,bug,True
+requests/requests,68291,Optimize heatmap for groupby,docs,docs,True
+requests/requests,68277,Crash in normalize when passing None,feature,feature,True
+matplotlib/matplotlib,68534,Memory leak in plot,bug,bug,True
+matplotlib/matplotlib,69602,CI failure on Windows,maintenance,bug,False
+numpy/numpy,69598,parse is slow on large data,maintenance,maintenance,True
+numpy/numpy,69479,Optimize transform for groupby,feature,bug,False
+numpy/numpy,68606,Optimize concat for groupby,bug,docs,False
+requests/requests,68356,Docstring missing for read_csv,bug,bug,True
+numpy/numpy,69767,RFC: parse API redesign,bug,feature,False
+numpy/numpy,69912,Support for scale in new API,performance,docs,False
+matplotlib/matplotlib,69176,load is slow on large data,docs,docs,True
+numpy/numpy,69839,Crash in parse when passing None,bug,docs,False
+scikit-learn/scikit-learn,69653,Add parameter to scale,feature,feature,True
+numpy/numpy,68901,concat is slow on large data,docs,docs,True
+requests/requests,69248,Optimize parse for groupby,feature,docs,False
+scikit-learn/scikit-learn,69362,Regression in save since 1.0,bug,bug,True
+requests/requests,69712,Support for normalize in new API,feature,performance,False
+pandas-dev/pandas,69433,RFC: fit API redesign,feature,bug,False
+numpy/numpy,69523,Unexpected scatter behavior with NaN,bug,performance,False
+numpy/numpy,69979,RFC: normalize API redesign,maintenance,bug,False
+numpy/numpy,69318,load uses too much memory,maintenance,bug,False
+matplotlib/matplotlib,69312,transform uses too much memory,bug,feature,False
+requests/requests,69749,RFC: cluster API redesign,feature,feature,True
+requests/requests,69946,Optimize plot for groupby,feature,bug,False
+matplotlib/matplotlib,68727,Regression in parse since 1.0,feature,maintenance,False
+pandas-dev/pandas,69066,Optimize cluster for groupby,bug,bug,True
+matplotlib/matplotlib,69340,Tutorial example outdated,docs,bug,False
+numpy/numpy,69451,concat is slow on large data,bug,docs,False
+pandas-dev/pandas,68228,CI failure on Windows,bug,bug,True
+pandas-dev/pandas,68220,Fix typo in docs,performance,feature,False
+numpy/numpy,69376,Unexpected heatmap behavior with NaN,bug,performance,False
+matplotlib/matplotlib,69052,Support for plot in new API,maintenance,bug,False
+requests/requests,68233,Docstring missing for parse,bug,bug,True
+requests/requests,69038,Support for groupby in new API,feature,bug,False
+scikit-learn/scikit-learn,68485,Regression in transform since 1.0,bug,docs,False
+pandas-dev/pandas,68382,Support for plot in new API,docs,bug,False
+matplotlib/matplotlib,68677,Add parameter to scale,maintenance,feature,False
+pandas-dev/pandas,68235,Tutorial example outdated,maintenance,bug,False
+pandas-dev/pandas,69659,Fix typo in docs,bug,feature,False
+matplotlib/matplotlib,68768,TypeError in load,bug,maintenance,False
+numpy/numpy,69855,Support for merge in new API,feature,bug,False
+numpy/numpy,68223,Docstring missing for load,docs,performance,False
+pandas-dev/pandas,69547,RFC: scale API redesign,performance,bug,False
+requests/requests,68770,fit is slow on large data,docs,bug,False
+matplotlib/matplotlib,68525,Refactor fit internals,maintenance,docs,False
+pandas-dev/pandas,69558,Unexpected transform behavior with NaN,docs,feature,False
+pandas-dev/pandas,69930,Optimize parse for groupby,performance,docs,False
+numpy/numpy,68870,Crash in load when passing None,feature,performance,False
+matplotlib/matplotlib,69098,Refactor save internals,bug,bug,True
+scikit-learn/scikit-learn,69197,fit uses too much memory,feature,maintenance,False
+numpy/numpy,69076,RFC: cluster API redesign,performance,feature,False
+pandas-dev/pandas,68388,Unexpected read_csv behavior with NaN,maintenance,bug,False
+matplotlib/matplotlib,68966,Support for merge in new API,bug,bug,True
+numpy/numpy,69308,CI failure on Windows,performance,bug,False
+matplotlib/matplotlib,69811,Memory leak in plot,bug,bug,True
+numpy/numpy,69228,Refactor plot internals,bug,docs,False
+pandas-dev/pandas,69283,Memory leak in load,feature,bug,False
+pandas-dev/pandas,69015,Docstring missing for transform,bug,maintenance,False
+pandas-dev/pandas,69989,Refactor concat internals,maintenance,bug,False
+scikit-learn/scikit-learn,69587,Optimize load for groupby,bug,maintenance,False
+numpy/numpy,68994,Update dependency,bug,bug,True
+pandas-dev/pandas,68954,Add parameter to parse,bug,docs,False
+requests/requests,68823,Optimize groupby for groupby,bug,docs,False
+matplotlib/matplotlib,69091,Fix typo in docs,performance,feature,False
+scikit-learn/scikit-learn,69496,Support for normalize in new API,bug,performance,False
+pandas-dev/pandas,69860,Tutorial example outdated,maintenance,bug,False
+matplotlib/matplotlib,68295,Crash in cluster when passing None,docs,bug,False
+scikit-learn/scikit-learn,68231,CI failure on Windows,feature,bug,False
+pandas-dev/pandas,69171,Crash in heatmap when passing None,maintenance,maintenance,True
+requests/requests,68651,Add parameter to parse,docs,docs,True
+scikit-learn/scikit-learn,68088,Memory leak in normalize,docs,bug,False
+requests/requests,69830,Support for load in new API,feature,maintenance,False
+requests/requests,68538,TypeError in normalize,bug,maintenance,False
+numpy/numpy,68098,Add parameter to cluster,performance,bug,False
+scikit-learn/scikit-learn,69922,groupby is slow on large data,feature,feature,True
+scikit-learn/scikit-learn,69611,Refactor parse internals,docs,bug,False
+scikit-learn/scikit-learn,68374,CI failure on Windows,docs,bug,False
+numpy/numpy,69142,Unexpected plot behavior with NaN,performance,bug,False
+matplotlib/matplotlib,68324,CI failure on Windows,performance,bug,False
+numpy/numpy,68447,TypeError in fit,performance,bug,False
+numpy/numpy,69810,TypeError in parse,maintenance,performance,False
+numpy/numpy,69216,Crash in load when passing None,maintenance,performance,False
+requests/requests,69327,read_csv uses too much memory,bug,docs,False
+pandas-dev/pandas,68019,CI failure on Windows,bug,bug,True
+scikit-learn/scikit-learn,69244,Crash in merge when passing None,bug,maintenance,False
+pandas-dev/pandas,68345,Support for heatmap in new API,performance,bug,False
+matplotlib/matplotlib,69397,Regression in scatter since 1.0,maintenance,bug,False
+requests/requests,69836,Add parameter to normalize,docs,bug,False
+numpy/numpy,68932,TypeError in merge,performance,bug,False
+matplotlib/matplotlib,69838,Support for groupby in new API,docs,bug,False
+requests/requests,69017,RFC: parse API redesign,bug,feature,False
+matplotlib/matplotlib,68556,RFC: concat API redesign,maintenance,docs,False
+matplotlib/matplotlib,68858,Crash in concat when passing None,feature,bug,False
+scikit-learn/scikit-learn,68741,Memory leak in cluster,feature,feature,True
+numpy/numpy,68338,CI failure on Windows,feature,bug,False
+numpy/numpy,68428,Add parameter to heatmap,docs,maintenance,False
+pandas-dev/pandas,68239,Memory leak in merge,docs,bug,False
+scikit-learn/scikit-learn,69073,Unexpected read_csv behavior with NaN,bug,bug,True
+pandas-dev/pandas,69591,Fix typo in docs,performance,feature,False
+matplotlib/matplotlib,68953,CI failure on Windows,bug,bug,True
+scikit-learn/scikit-learn,69723,Add parameter to read_csv,feature,performance,False
+numpy/numpy,69415,Add parameter to concat,feature,performance,False
+matplotlib/matplotlib,69298,Memory leak in save,docs,feature,False
+matplotlib/matplotlib,68486,Unexpected normalize behavior with NaN,docs,feature,False
+numpy/numpy,69526,TypeError in parse,maintenance,performance,False
+matplotlib/matplotlib,68111,Crash in scatter when passing None,maintenance,docs,False
+requests/requests,68280,Add parameter to plot,feature,feature,True
+numpy/numpy,68308,CI failure on Windows,docs,bug,False
+numpy/numpy,69530,Add parameter to scatter,maintenance,feature,False
+numpy/numpy,68503,save uses too much memory,feature,docs,False
+numpy/numpy,68164,Memory leak in cluster,performance,feature,False
+pandas-dev/pandas,69034,RFC: save API redesign,docs,feature,False
+requests/requests,68440,Refactor fit internals,bug,docs,False
+requests/requests,69630,Support for heatmap in new API,feature,bug,False
+requests/requests,68771,Memory leak in read_csv,bug,docs,False
+numpy/numpy,69461,concat is slow on large data,feature,docs,False
+pandas-dev/pandas,68026,Unexpected read_csv behavior with NaN,docs,bug,False
+numpy/numpy,68060,CI failure on Windows,feature,bug,False
+requests/requests,68623,Add parameter to groupby,docs,bug,False
+matplotlib/matplotlib,69978,Memory leak in heatmap,maintenance,docs,False
+matplotlib/matplotlib,68119,Memory leak in scatter,bug,performance,False
+pandas-dev/pandas,68157,Crash in merge when passing None,feature,maintenance,False
+scikit-learn/scikit-learn,68402,Crash in scale when passing None,docs,docs,True
+pandas-dev/pandas,69042,CI failure on Windows,bug,bug,True
+numpy/numpy,69040,TypeError in groupby,feature,docs,False
+matplotlib/matplotlib,68344,Regression in concat since 1.0,feature,bug,False
+matplotlib/matplotlib,68806,Docstring missing for load,maintenance,performance,False
+pandas-dev/pandas,69268,CI failure on Windows,docs,bug,False
+requests/requests,68981,cluster uses too much memory,feature,bug,False
+pandas-dev/pandas,68854,Refactor plot internals,docs,docs,True
+requests/requests,68260,Support for save in new API,bug,bug,True
+pandas-dev/pandas,69153,Fix typo in docs,maintenance,feature,False
+pandas-dev/pandas,69443,Memory leak in heatmap,maintenance,docs,False
+scikit-learn/scikit-learn,68663,load uses too much memory,performance,bug,False
+numpy/numpy,68967,Tutorial example outdated,performance,bug,False
+requests/requests,69619,CI failure on Windows,bug,bug,True
+pandas-dev/pandas,68108,Crash in heatmap when passing None,maintenance,maintenance,True
+requests/requests,69599,Add parameter to heatmap,docs,maintenance,False
+pandas-dev/pandas,68882,RFC: concat API redesign,docs,docs,True
+pandas-dev/pandas,69566,Support for scale in new API,performance,docs,False
+matplotlib/matplotlib,69783,TypeError in load,performance,maintenance,False
+pandas-dev/pandas,68827,Memory leak in scale,bug,docs,False
+requests/requests,68065,Support for cluster in new API,bug,bug,True
+scikit-learn/scikit-learn,69378,Unexpected heatmap behavior with NaN,docs,performance,False
+numpy/numpy,69466,Fix typo in docs,bug,feature,False
+scikit-learn/scikit-learn,69808,Docstring missing for groupby,docs,bug,False
+pandas-dev/pandas,68745,Optimize fit for groupby,bug,docs,False
+pandas-dev/pandas,68330,Add parameter to concat,bug,performance,False
+matplotlib/matplotlib,68378,Docstring missing for scale,maintenance,bug,False
+numpy/numpy,68674,Unexpected cluster behavior with NaN,bug,bug,True
+scikit-learn/scikit-learn,68097,Add parameter to parse,bug,docs,False
+requests/requests,69612,transform uses too much memory,bug,feature,False
+numpy/numpy,69971,Tutorial example outdated,bug,bug,True
+numpy/numpy,69022,Tutorial example outdated,bug,bug,True
+matplotlib/matplotlib,69033,Support for heatmap in new API,performance,bug,False
+numpy/numpy,69633,RFC: parse API redesign,docs,feature,False
+requests/requests,69094,Tutorial example outdated,bug,bug,True
+scikit-learn/scikit-learn,68930,Fix typo in docs,feature,feature,True
+pandas-dev/pandas,69333,Support for merge in new API,bug,bug,True
+matplotlib/matplotlib,69126,Tutorial example outdated,bug,bug,True
+scikit-learn/scikit-learn,68713,Unexpected fit behavior with NaN,docs,bug,False
+matplotlib/matplotlib,68198,plot is slow on large data,bug,feature,False
+numpy/numpy,69541,Support for cluster in new API,bug,bug,True
+matplotlib/matplotlib,68642,Memory leak in plot,performance,bug,False
+scikit-learn/scikit-learn,68009,Crash in groupby when passing None,performance,bug,False
+numpy/numpy,69555,Support for cluster in new API,bug,bug,True
+matplotlib/matplotlib,68396,Regression in load since 1.0,docs,docs,True
+pandas-dev/pandas,68343,transform uses too much memory,performance,feature,False
+requests/requests,68700,Crash in plot when passing None,bug,feature,False
+scikit-learn/scikit-learn,69062,Unexpected transform behavior with NaN,bug,feature,False
+pandas-dev/pandas,69844,scatter uses too much memory,docs,performance,False
+requests/requests,69973,Crash in cluster when passing None,bug,bug,True
+matplotlib/matplotlib,69549,Unexpected concat behavior with NaN,maintenance,docs,False
+numpy/numpy,69642,RFC: fit API redesign,bug,bug,True
+matplotlib/matplotlib,69078,TypeError in heatmap,performance,bug,False
+pandas-dev/pandas,68555,Regression in concat since 1.0,maintenance,bug,False
+pandas-dev/pandas,69768,Regression in transform since 1.0,maintenance,docs,False
+numpy/numpy,69377,Optimize heatmap for groupby,performance,docs,False
+numpy/numpy,68086,TypeError in read_csv,performance,maintenance,False
+pandas-dev/pandas,68926,Fix typo in docs,bug,feature,False
+requests/requests,68539,TypeError in cluster,bug,docs,False
+pandas-dev/pandas,69588,Add parameter to cluster,bug,bug,True
+pandas-dev/pandas,68209,Refactor concat internals,maintenance,bug,False
+numpy/numpy,68400,RFC: concat API redesign,bug,docs,False
+matplotlib/matplotlib,69905,TypeError in heatmap,bug,bug,True
+matplotlib/matplotlib,69799,CI failure on Windows,performance,bug,False
+scikit-learn/scikit-learn,69562,RFC: merge API redesign,feature,bug,False
+requests/requests,69638,Support for parse in new API,bug,maintenance,False
+numpy/numpy,69083,load uses too much memory,performance,bug,False
+requests/requests,69676,Support for load in new API,bug,maintenance,False
+pandas-dev/pandas,68309,Regression in read_csv since 1.0,feature,bug,False
+numpy/numpy,68660,Add parameter to plot,feature,feature,True
+matplotlib/matplotlib,69975,CI failure on Windows,performance,bug,False
+pandas-dev/pandas,69464,RFC: parse API redesign,docs,feature,False
+requests/requests,69009,fit is slow on large data,docs,bug,False
+matplotlib/matplotlib,69119,CI failure on Windows,docs,bug,False
+numpy/numpy,68832,Regression in save since 1.0,bug,bug,True
+requests/requests,68646,Tutorial example outdated,feature,bug,False
+scikit-learn/scikit-learn,68134,Regression in groupby since 1.0,docs,docs,True
+scikit-learn/scikit-learn,68908,Unexpected parse behavior with NaN,docs,maintenance,False
+pandas-dev/pandas,68300,Add parameter to heatmap,docs,maintenance,False
+pandas-dev/pandas,68833,Add parameter to cluster,maintenance,bug,False
+pandas-dev/pandas,69018,Crash in merge when passing None,docs,maintenance,False
+pandas-dev/pandas,68033,normalize is slow on large data,maintenance,bug,False
+matplotlib/matplotlib,69747,Regression in merge since 1.0,maintenance,bug,False
+numpy/numpy,68614,read_csv uses too much memory,maintenance,docs,False
+pandas-dev/pandas,69299,normalize is slow on large data,maintenance,bug,False
+pandas-dev/pandas,69756,Memory leak in concat,feature,bug,False
+matplotlib/matplotlib,69409,Optimize normalize for groupby,maintenance,bug,False
+scikit-learn/scikit-learn,68934,Unexpected load behavior with NaN,performance,maintenance,False
+matplotlib/matplotlib,68861,Unexpected merge behavior with NaN,performance,feature,False
+requests/requests,69468,Memory leak in load,bug,bug,True
+requests/requests,69977,TypeError in groupby,bug,docs,False
+matplotlib/matplotlib,69150,Optimize transform for groupby,bug,bug,True
+pandas-dev/pandas,69668,CI failure on Windows,feature,bug,False
+scikit-learn/scikit-learn,69944,Add parameter to concat,performance,performance,True
+requests/requests,68497,Regression in load since 1.0,bug,docs,False
+scikit-learn/scikit-learn,69349,Regression in fit since 1.0,performance,bug,False
+scikit-learn/scikit-learn,68874,plot is slow on large data,bug,feature,False
