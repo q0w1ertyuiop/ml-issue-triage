@@ -1,0 +1,9 @@
+field,rule,value,action
+state_reason,missing_ratio,0.285,见处理依据
+closed_at,missing_ratio,0.285,见处理依据
+title,empty_string,0.0,drop_if_title_empty
+body,empty_string,0.0,drop_if_title_empty
+number,duplicate_by_repo_number,0.0,drop_duplicates
+updated_at,updated_lt_created,0.0,swap_when_inverted
+state,invalid_state,0.0,drop
+is_pull_request,pull_request_in_issues,0.0,drop_pr

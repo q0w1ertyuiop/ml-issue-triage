@@ -1,0 +1,83 @@
+{
+  "labeled_rows": 2041,
+  "results": [
+    {
+      "split": "时间划分(2026前->2026后)",
+      "train": 864,
+      "test": 1177,
+      "test_dist": {
+        "bug": 566,
+        "docs": 214,
+        "feature": 208,
+        "maintenance": 136,
+        "performance": 53
+      },
+      "models": {
+        "多数类基线": {
+          "accuracy": 0.4809,
+          "macro_f1": 0.1299
+        },
+        "词袋+逻辑回归": {
+          "accuracy": 0.8462,
+          "macro_f1": 0.6968
+        },
+        "词袋+线性SVM": {
+          "accuracy": 0.8454,
+          "macro_f1": 0.7217
+        }
+      }
+    },
+    {
+      "split": "跨仓库(留出matplotlib)",
+      "train": 1575,
+      "test": 466,
+      "test_dist": {
+        "maintenance": 127,
+        "feature": 126,
+        "docs": 125,
+        "bug": 79,
+        "performance": 9
+      },
+      "models": {
+        "多数类基线": {
+          "accuracy": 0.1695,
+          "macro_f1": 0.058
+        },
+        "词袋+逻辑回归": {
+          "accuracy": 0.7039,
+          "macro_f1": 0.583
+        },
+        "词袋+线性SVM": {
+          "accuracy": 0.7124,
+          "macro_f1": 0.6142
+        }
+      }
+    },
+    {
+      "split": "跨仓库(留出scikit-learn)",
+      "train": 1329,
+      "test": 712,
+      "test_dist": {
+        "bug": 325,
+        "feature": 174,
+        "docs": 130,
+        "maintenance": 66,
+        "performance": 17
+      },
+      "models": {
+        "多数类基线": {
+          "accuracy": 0.4565,
+          "macro_f1": 0.1254
+        },
+        "词袋+逻辑回归": {
+          "accuracy": 0.6489,
+          "macro_f1": 0.5334
+        },
+        "词袋+线性SVM": {
+          "accuracy": 0.6896,
+          "macro_f1": 0.5819
+        }
+      }
+    }
+  ]
+}

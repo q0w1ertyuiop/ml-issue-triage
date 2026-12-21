@@ -1,0 +1,6 @@
+candidate,rows,cols,desc,basis,type_dist
+C1_baseline,2000,26,清洗+整合全量 issue（含无 label）,基线：保留所有样本，用于分析和半监督实验,"{'bug': 495, 'docs': 357, 'feature': 341, 'performance': 306, 'maintenance': 261}"
+C2_typed_only,1760,26,只保留能映射到 5 类的有 label issue,EDA-Q1: 监督学习主集,"{'bug': 495, 'docs': 357, 'feature': 341, 'performance': 306, 'maintenance': 261}"
+C3_binary_bug,1760,27,二分类：bug(1) vs 非 bug(0),派生任务：缺陷检测,"{'bug': 495, 'docs': 357, 'feature': 341, 'performance': 306, 'maintenance': 261}"
+C4_active_only,1765,26,只保留评论数 >=2 的活跃 issue,EDA-Q3: 评论数与状态强相关,"{'bug': 444, 'docs': 319, 'feature': 295, 'performance': 276, 'maintenance': 226}"
+C5_repo_stratified,1000,25,按 repo 分层，每 repo 最多 200 条,EDA-Q2: 跨仓库分布不均,"{'bug': 255, 'docs': 174, 'feature': 162, 'performance': 154, 'maintenance': 131}"

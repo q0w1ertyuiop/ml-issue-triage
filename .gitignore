@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+.DS_Store
+
+# PyInstaller 打包中间产物（体积大，不进版本库）
+04-软件交付/build/
+04-软件交付/dist/
+04-软件交付/installer_output/
+04-软件交付/*.spec
+
+# 临时/虚拟环境
+_venv/
+_docxgen/
+_work/

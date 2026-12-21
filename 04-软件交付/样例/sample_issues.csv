@@ -1,0 +1,21 @@
+﻿repo,number,title
+requests/requests,69868,Unexpected cluster behavior with NaN
+scikit-learn/scikit-learn,68057,Fix typo in docs
+numpy/numpy,69371,Tutorial example outdated
+requests/requests,69478,RFC: parse API redesign
+numpy/numpy,69054,Crash in concat when passing None
+requests/requests,68740,Support for parse in new API
+scikit-learn/scikit-learn,69039,CI failure on Windows
+matplotlib/matplotlib,69929,Docstring missing for plot
+scikit-learn/scikit-learn,68104,Tutorial example outdated
+numpy/numpy,68936,Refactor parse internals
+numpy/numpy,69239,Unexpected scale behavior with NaN
+numpy/numpy,68828,Add parameter to normalize
+pandas-dev/pandas,68564,parse is slow on large data
+requests/requests,68422,Memory leak in scale
+numpy/numpy,68055,RFC: save API redesign
+pandas-dev/pandas,69183,Docstring missing for scale
+matplotlib/matplotlib,69389,TypeError in scale
+requests/requests,69962,Support for concat in new API
+numpy/numpy,69617,Docstring missing for concat
+pandas-dev/pandas,69360,Fix typo in docs

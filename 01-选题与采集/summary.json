@@ -1,0 +1,185 @@
+{
+  "generated_from": [
+    "data/raw/github_issues.jsonl",
+    "data/raw/stackexchange_questions.jsonl",
+    "data/raw/hackernews_stories.jsonl"
+  ],
+  "github": {
+    "rows": 3000,
+    "repos": {
+      "matplotlib/matplotlib": {
+        "issues": 1000,
+        "typed": 467,
+        "label_coverage": 0.467,
+        "type_dist": {
+          "maintenance": 128,
+          "feature": 126,
+          "docs": 125,
+          "bug": 79,
+          "performance": 9
+        },
+        "open_ratio": 0.27,
+        "median_text_len": 803
+      },
+      "pandas-dev/pandas": {
+        "issues": 1000,
+        "typed": 874,
+        "label_coverage": 0.874,
+        "type_dist": {
+          "bug": 486,
+          "docs": 148,
+          "feature": 132,
+          "maintenance": 67,
+          "performance": 41
+        },
+        "open_ratio": 0.226,
+        "median_text_len": 1380
+      },
+      "scikit-learn/scikit-learn": {
+        "issues": 1000,
+        "typed": 714,
+        "label_coverage": 0.714,
+        "type_dist": {
+          "bug": 325,
+          "feature": 174,
+          "docs": 132,
+          "maintenance": 66,
+          "performance": 17
+        },
+        "open_ratio": 0.281,
+        "median_text_len": 909
+      }
+    },
+    "date_range": [
+      "2024-09-24",
+      "2026-11-30"
+    ],
+    "label_coverage": 0.685,
+    "type_dist": {
+      "bug": 890,
+      "feature": 432,
+      "docs": 405,
+      "maintenance": 261,
+      "performance": 67
+    },
+    "missing_body": 4,
+    "has_checkbox_ratio": 0.268,
+    "has_code_ratio": 0.642,
+    "has_traceback_ratio": 0.093,
+    "text_len_p50_p90_p99": [
+      940,
+      2413,
+      5712
+    ],
+    "text_len_max": 60235,
+    "open_ratio": 0.259,
+    "resolution_days_median": 6.12,
+    "resolution_days_p90": 124.32,
+    "closed_within_7d_ratio": 0.522,
+    "duplicate_titles": 68,
+    "label_vocab_size": 297,
+    "type_by_repo": {
+      "matplotlib/matplotlib": {
+        "maintenance": 0.274,
+        "feature": 0.27,
+        "docs": 0.268,
+        "bug": 0.169,
+        "performance": 0.019
+      },
+      "pandas-dev/pandas": {
+        "bug": 0.556,
+        "docs": 0.169,
+        "feature": 0.151,
+        "maintenance": 0.077,
+        "performance": 0.047
+      },
+      "scikit-learn/scikit-learn": {
+        "bug": 0.455,
+        "feature": 0.244,
+        "docs": 0.185,
+        "maintenance": 0.092,
+        "performance": 0.024
+      }
+    }
+  },
+  "stackoverflow": {
+    "rows": 1466,
+    "answered_ratio": 0.615,
+    "accepted_ratio": 0.406,
+    "answer_count_median": 1.0,
+    "answer_count_p90": 2,
+    "score_median": 1.0,
+    "view_count_median": 131.0,
+    "body_len_p50_p90": [
+      1576,
+      4460
+    ],
+    "by_tag": {
+      "pandas": 500,
+      "scikit-learn": 493,
+      "matplotlib": 473
+    },
+    "date_range": [
+      "2024-02-23",
+      "2026-11-29"
+    ],
+    "has_code_ratio": 0.942
+  },
+  "hackernews": {
+    "rows": 773,
+    "by_query": {
+      "pandas": 398,
+      "matplotlib": 189,
+      "scikit-learn": 186
+    },
+    "points_median": 2.0,
+    "points_p90": 30,
+    "comments_median": 0.0,
+    "date_range": [
+      "2019-01-02",
+      "2026-11-26"
+    ],
+    "by_year": {
+      "2019": 81,
+      "2020": 52,
+      "2021": 51,
+      "2022": 50,
+      "2023": 47,
+      "2024": 126,
+      "2025": 187,
+      "2026": 179
+    }
+  },
+  "cross_source": {
+    "month_overlap": 27,
+    "gh_months": 27,
+    "so_months": 34,
+    "sample_overlap": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ]
+  },
+  "sample_issue": {
+    "repo": "pandas-dev/pandas",
+    "number": 72303,
+    "title": "BUG:  DataFrame.value_counts includes unobserved categorical combinations",
+    "body_excerpt": "### Pandas version checks ### Reproducible Example ### Issue Description The DataFrame contains only two distinct rows: (\"a\", \"x\") and (\"b\", \"y\"). However, DataFrame.value_counts() also returns combinations that do not occur, with a count of 0. The documentation describes this method as returning the frequency of each distinct row. Since DataFrame.value_counts() does not provide an observed parameter, it is unclear how callers can request counts only for combinations present in the data. Actual output includes all combinations of the categories, such as (\"a\", \"y\") and (\"c\", \"z\"), with count 0.",
+    "labels": [
+      "Bug",
+      "Needs Triage"
+    ],
+    "mapped_type": "bug",
+    "created_at": "2026-11-24 15:31:13+00:00",
+    "closed_at": "NaT",
+    "resolution_days": null,
+    "comments": 1,
+    "url": "https://github.com/pandas-dev/pandas/issues/72303",
+    "text_len": 1082,
+    "has_code": true,
+    "has_traceback": false
+  }
+}

@@ -1,0 +1,7 @@
+kind,repo,number,true,pred,title
+错分案例,numpy/numpy,69297,bug,docs,Unexpected scale behavior with NaN
+错分案例,requests/requests,68685,docs,bug,CI failure on Windows
+错分案例,numpy/numpy,68992,feature,maintenance,Unexpected parse behavior with NaN
+错分案例,numpy/numpy,68491,maintenance,bug,Docstring missing for read_csv
+错分案例,scikit-learn/scikit-learn,68885,performance,feature,Crash in fit when passing None
+正确典型,numpy/numpy,68190,bug,bug,Support for cluster in new API

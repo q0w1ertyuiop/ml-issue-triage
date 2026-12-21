@@ -1,0 +1,1761 @@
+source,repo,number,title,body,labels,state,state_reason,created_at,closed_at,updated_at,comments,is_pull_request,author_association,url,keyword,month,labels_list,n_labels,so_n_questions,so_total_answers,so_total_views,hn_n_stories,hn_total_points,hn_total_comments,type
+github,scikit-learn/scikit-learn,68703,Fix typo in docs,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-04 22:00:00+00:00,,2024-08-04 22:00:00+00:00,9,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68703,scikit-learn,2024-08,['Enhancement'],1,40,91,90174,1,70,17,feature
+github,requests/requests,68685,CI failure on Windows,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Documentation']",open,,2024-08-04 23:00:00+00:00,,2024-08-04 23:00:00+00:00,8,False,NONE,https://github.com/requests/requests/issues/68685,,2024-08,"['Enhancement', 'Documentation']",2,0,0,0,0,0,0,docs
+github,numpy/numpy,69297,Unexpected scale behavior with NaN,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Bug']",closed,completed,2024-08-05 04:00:00+00:00,2024-08-20T04:00:00Z,2024-08-20 04:00:00+00:00,11,False,MEMBER,https://github.com/numpy/numpy/issues/69297,,2024-08,"['Performance', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,68443,Crash in scatter when passing None,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-05 17:00:00+00:00,,2024-08-05 17:00:00+00:00,3,False,NONE,https://github.com/matplotlib/matplotlib/issues/68443,matplotlib,2024-08,['Documentation'],1,39,107,99217,1,135,38,docs
+github,requests/requests,68662,Optimize concat for groupby,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Enhancement']",closed,completed,2024-08-06 03:00:00+00:00,2024-09-02T03:00:00Z,2024-09-02 03:00:00+00:00,6,False,NONE,https://github.com/requests/requests/issues/68662,,2024-08,"['Documentation', 'Enhancement']",2,0,0,0,0,0,0,docs
+github,numpy/numpy,68491,Docstring missing for read_csv,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-06 03:00:00+00:00,2024-08-28T03:00:00Z,2024-08-28 03:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68491,,2024-08,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,68190,Support for cluster in new API,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-06 04:00:00+00:00,,2024-08-06 04:00:00+00:00,11,False,NONE,https://github.com/numpy/numpy/issues/68190,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,numpy/numpy,68992,Unexpected parse behavior with NaN,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-06 17:00:00+00:00,2024-08-21T17:00:00Z,2024-08-21 17:00:00+00:00,11,False,NONE,https://github.com/numpy/numpy/issues/68992,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,68956,Add parameter to merge,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintenance']",closed,completed,2024-08-06 23:00:00+00:00,2024-08-11T23:00:00Z,2024-08-11 23:00:00+00:00,14,False,NONE,https://github.com/numpy/numpy/issues/68956,,2024-08,"['Enhancement', 'Maintenance']",2,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,68473,load uses too much memory,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-07 12:00:00+00:00,2024-08-11T12:00:00Z,2024-08-11 12:00:00+00:00,15,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68473,pandas,2024-08,['Maintenance'],1,58,134,140524,10,543,344,maintenance
+github,matplotlib/matplotlib,69992,Memory leak in scatter,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-07 18:00:00+00:00,2024-08-15T18:00:00Z,2024-08-15 18:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69992,matplotlib,2024-08,['Enhancement'],1,39,107,99217,1,135,38,feature
+github,numpy/numpy,69391,Add parameter to plot,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-08 01:00:00+00:00,2024-08-10T01:00:00Z,2024-08-10 01:00:00+00:00,1,False,NONE,https://github.com/numpy/numpy/issues/69391,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,68885,Crash in fit when passing None,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Good First Issue', 'Performance']",closed,completed,2024-08-08 08:00:00+00:00,2024-08-23T08:00:00Z,2024-08-23 08:00:00+00:00,7,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68885,scikit-learn,2024-08,"['Good First Issue', 'Performance']",2,40,91,90174,1,70,17,performance
+github,scikit-learn/scikit-learn,68496,TypeError in concat,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-08 12:00:00+00:00,2024-08-10T12:00:00Z,2024-08-10 12:00:00+00:00,0,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68496,scikit-learn,2024-08,['Enhancement'],1,40,91,90174,1,70,17,feature
+github,scikit-learn/scikit-learn,68504,Support for cluster in new API,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-08 16:00:00+00:00,2024-08-22T16:00:00Z,2024-08-22 16:00:00+00:00,3,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68504,scikit-learn,2024-08,['Documentation'],1,40,91,90174,1,70,17,docs
+github,pandas-dev/pandas,68221,Crash in transform when passing None,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'CI']",closed,completed,2024-08-08 19:00:00+00:00,2024-08-26T19:00:00Z,2024-08-26 19:00:00+00:00,14,False,NONE,https://github.com/pandas-dev/pandas/issues/68221,pandas,2024-08,"['Maintenance', 'CI']",2,58,134,140524,10,543,344,maintenance
+github,numpy/numpy,69208,Optimize heatmap for groupby,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-08-09 04:00:00+00:00,,2024-08-09 04:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69208,,2024-08,['Performance'],1,0,0,0,0,0,0,performance
+github,matplotlib/matplotlib,69319,Tutorial example outdated,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'CI']",open,,2024-08-09 13:00:00+00:00,,2024-08-09 13:00:00+00:00,9,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69319,matplotlib,2024-08,"['Enhancement', 'CI']",2,39,107,99217,1,135,38,feature
+github,pandas-dev/pandas,68542,Add parameter to plot,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-10 07:00:00+00:00,2024-08-16T07:00:00Z,2024-08-16 07:00:00+00:00,10,False,NONE,https://github.com/pandas-dev/pandas/issues/68542,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,matplotlib/matplotlib,69003,concat uses too much memory,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Documentation']",open,,2024-08-10 16:00:00+00:00,,2024-08-10 16:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69003,matplotlib,2024-08,"['Documentation', 'Documentation']",2,39,107,99217,1,135,38,docs
+github,scikit-learn/scikit-learn,68004,Add parameter to fit,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-10 23:00:00+00:00,,2024-08-10 23:00:00+00:00,8,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68004,scikit-learn,2024-08,['Documentation'],1,40,91,90174,1,70,17,docs
+github,matplotlib/matplotlib,69070,Add parameter to merge,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-08-11 00:00:00+00:00,2024-08-30T00:00:00Z,2024-08-30 00:00:00+00:00,0,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69070,matplotlib,2024-08,"['Documentation', 'Bug']",2,39,107,99217,1,135,38,bug
+github,requests/requests,68377,scatter uses too much memory,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-11 04:00:00+00:00,,2024-08-11 04:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68377,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,68392,Docstring missing for transform,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-11 05:00:00+00:00,2024-09-03T05:00:00Z,2024-09-03 05:00:00+00:00,9,False,MEMBER,https://github.com/numpy/numpy/issues/68392,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,scikit-learn/scikit-learn,69363,Regression in heatmap since 1.0,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-08-11 13:00:00+00:00,2024-08-13T13:00:00Z,2024-08-13 13:00:00+00:00,5,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69363,scikit-learn,2024-08,['Performance'],1,40,91,90174,1,70,17,performance
+github,numpy/numpy,69316,Regression in parse since 1.0,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-12 07:00:00+00:00,2024-08-31T07:00:00Z,2024-08-31 07:00:00+00:00,10,False,MEMBER,https://github.com/numpy/numpy/issues/69316,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,scikit-learn/scikit-learn,69439,Add parameter to parse,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-12 07:00:00+00:00,,2024-08-12 07:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69439,scikit-learn,2024-08,['Documentation'],1,40,91,90174,1,70,17,docs
+github,pandas-dev/pandas,68783,Crash in scale when passing None,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-12 13:00:00+00:00,2024-08-31T13:00:00Z,2024-08-31 13:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68783,pandas,2024-08,['Maintenance'],1,58,134,140524,10,543,344,maintenance
+github,requests/requests,69311,TypeError in scale,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-12 14:00:00+00:00,,2024-08-12 14:00:00+00:00,3,False,CONTRIBUTOR,https://github.com/requests/requests/issues/69311,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,68902,Unexpected scatter behavior with NaN,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-12 19:00:00+00:00,2024-08-31T19:00:00Z,2024-08-31 19:00:00+00:00,13,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68902,matplotlib,2024-08,['Documentation'],1,39,107,99217,1,135,38,docs
+github,pandas-dev/pandas,69655,Refactor save internals,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-12 19:00:00+00:00,2024-09-05T19:00:00Z,2024-09-05 19:00:00+00:00,11,False,NONE,https://github.com/pandas-dev/pandas/issues/69655,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,numpy/numpy,69551,Memory leak in normalize,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-12 23:00:00+00:00,2024-09-04T23:00:00Z,2024-09-04 23:00:00+00:00,11,False,MEMBER,https://github.com/numpy/numpy/issues/69551,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,68429,Fix typo in docs,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-08-13 02:00:00+00:00,2024-08-24T02:00:00Z,2024-08-24 02:00:00+00:00,14,False,MEMBER,https://github.com/numpy/numpy/issues/68429,,2024-08,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,requests/requests,69918,Update dependency,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-13 03:00:00+00:00,2024-08-28T03:00:00Z,2024-08-28 03:00:00+00:00,4,False,NONE,https://github.com/requests/requests/issues/69918,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,requests/requests,68977,Update dependency,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-13 05:00:00+00:00,2024-09-08T05:00:00Z,2024-09-08 05:00:00+00:00,8,False,NONE,https://github.com/requests/requests/issues/68977,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,requests/requests,68840,Docstring missing for normalize,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-13 08:00:00+00:00,2024-08-21T08:00:00Z,2024-08-21 08:00:00+00:00,10,False,MEMBER,https://github.com/requests/requests/issues/68840,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,69124,Update dependency,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-14 07:00:00+00:00,2024-08-21T07:00:00Z,2024-08-21 07:00:00+00:00,12,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69124,,2024-08,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,68001,TypeError in scatter,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-14 09:00:00+00:00,,2024-08-14 09:00:00+00:00,9,False,MEMBER,https://github.com/numpy/numpy/issues/68001,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69567,Unexpected concat behavior with NaN,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Documentation']",closed,completed,2024-08-14 20:00:00+00:00,2024-08-31T20:00:00Z,2024-08-31 20:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69567,scikit-learn,2024-08,"['Enhancement', 'Documentation']",2,40,91,90174,1,70,17,docs
+github,scikit-learn/scikit-learn,69289,Update dependency,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-14 23:00:00+00:00,2024-08-17T23:00:00Z,2024-08-17 23:00:00+00:00,5,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69289,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,matplotlib/matplotlib,68769,Tutorial example outdated,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-15 00:00:00+00:00,2024-09-14T00:00:00Z,2024-09-14 00:00:00+00:00,3,False,NONE,https://github.com/matplotlib/matplotlib/issues/68769,matplotlib,2024-08,['Documentation'],1,39,107,99217,1,135,38,docs
+github,pandas-dev/pandas,69848,Crash in heatmap when passing None,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-15 02:00:00+00:00,,2024-08-15 02:00:00+00:00,10,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69848,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,scikit-learn/scikit-learn,68305,Tutorial example outdated,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-15 08:00:00+00:00,,2024-08-15 08:00:00+00:00,11,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68305,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,numpy/numpy,69320,TypeError in cluster,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-15 15:00:00+00:00,2024-09-12T15:00:00Z,2024-09-12 15:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69320,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,69490,normalize is slow on large data,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-15 16:00:00+00:00,2024-08-31T16:00:00Z,2024-08-31 16:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69490,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,requests/requests,69628,scale uses too much memory,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",open,,2024-08-16 07:00:00+00:00,,2024-08-16 07:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/requests/requests/issues/69628,,2024-08,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,69815,TypeError in read_csv,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-16 08:00:00+00:00,,2024-08-16 08:00:00+00:00,0,False,NONE,https://github.com/numpy/numpy/issues/69815,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,68136,read_csv is slow on large data,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-16 11:00:00+00:00,,2024-08-16 11:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68136,matplotlib,2024-08,['Documentation'],1,39,107,99217,1,135,38,docs
+github,pandas-dev/pandas,68825,scale uses too much memory,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['CI', 'Bug']",closed,completed,2024-08-16 14:00:00+00:00,2024-08-23T14:00:00Z,2024-08-23 14:00:00+00:00,12,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68825,pandas,2024-08,"['CI', 'Bug']",2,58,134,140524,10,543,344,bug
+github,numpy/numpy,68696,RFC: scale API redesign,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-17 05:00:00+00:00,2024-09-16T05:00:00Z,2024-09-16 05:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68696,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68307,Optimize scatter for groupby,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Performance']",closed,completed,2024-08-17 06:00:00+00:00,2024-08-25T06:00:00Z,2024-08-25 06:00:00+00:00,8,False,NONE,https://github.com/pandas-dev/pandas/issues/68307,pandas,2024-08,"['Performance', 'Performance']",2,58,134,140524,10,543,344,performance
+github,requests/requests,68451,Update dependency,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Question']",closed,completed,2024-08-17 10:00:00+00:00,2024-09-06T10:00:00Z,2024-09-06 10:00:00+00:00,4,False,MEMBER,https://github.com/requests/requests/issues/68451,,2024-08,"['Bug', 'Question']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,68006,Tutorial example outdated,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Bug']",closed,completed,2024-08-17 15:00:00+00:00,2024-08-21T15:00:00Z,2024-08-21 15:00:00+00:00,7,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68006,scikit-learn,2024-08,"['Bug', 'Bug']",2,40,91,90174,1,70,17,bug
+github,numpy/numpy,68076,Unexpected read_csv behavior with NaN,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-17 22:00:00+00:00,2024-08-19T22:00:00Z,2024-08-19 22:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68076,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,69444,Memory leak in save,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-18 00:00:00+00:00,2024-08-20T00:00:00Z,2024-08-20 00:00:00+00:00,1,False,NONE,https://github.com/numpy/numpy/issues/69444,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,pandas-dev/pandas,68549,Update dependency,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-08-18 06:00:00+00:00,2024-09-17T06:00:00Z,2024-09-17 06:00:00+00:00,3,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68549,pandas,2024-08,['Docs'],1,58,134,140524,10,543,344,docs
+github,scikit-learn/scikit-learn,69616,Memory leak in plot,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-18 10:00:00+00:00,2024-08-28T10:00:00Z,2024-08-28 10:00:00+00:00,4,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69616,scikit-learn,2024-08,['Enhancement'],1,40,91,90174,1,70,17,feature
+github,matplotlib/matplotlib,68890,save uses too much memory,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-18 16:00:00+00:00,2024-09-03T16:00:00Z,2024-09-03 16:00:00+00:00,10,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68890,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,matplotlib/matplotlib,68676,Update dependency,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-18 17:00:00+00:00,,2024-08-18 17:00:00+00:00,1,False,NONE,https://github.com/matplotlib/matplotlib/issues/68676,matplotlib,2024-08,['Enhancement'],1,39,107,99217,1,135,38,feature
+github,pandas-dev/pandas,69623,Docstring missing for cluster,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-08-18 20:00:00+00:00,2024-08-29T20:00:00Z,2024-08-29 20:00:00+00:00,12,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69623,pandas,2024-08,['Docs'],1,58,134,140524,10,543,344,docs
+github,matplotlib/matplotlib,68107,Docstring missing for save,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-19 02:00:00+00:00,2024-09-18T02:00:00Z,2024-09-18 02:00:00+00:00,9,False,NONE,https://github.com/matplotlib/matplotlib/issues/68107,matplotlib,2024-08,['Maintenance'],1,39,107,99217,1,135,38,maintenance
+github,numpy/numpy,69247,Fix typo in docs,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-08-19 07:00:00+00:00,2024-08-29T07:00:00Z,2024-08-29 07:00:00+00:00,12,False,MEMBER,https://github.com/numpy/numpy/issues/69247,,2024-08,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,requests/requests,69277,Tutorial example outdated,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-19 08:00:00+00:00,2024-08-30T08:00:00Z,2024-08-30 08:00:00+00:00,6,False,NONE,https://github.com/requests/requests/issues/69277,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,68742,TypeError in heatmap,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-19 09:00:00+00:00,,2024-08-19 09:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68742,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,matplotlib/matplotlib,69334,Docstring missing for merge,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-19 10:00:00+00:00,,2024-08-19 10:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69334,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,requests/requests,68387,Update dependency,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-08-19 11:00:00+00:00,2024-09-12T11:00:00Z,2024-09-12 11:00:00+00:00,7,False,MEMBER,https://github.com/requests/requests/issues/68387,,2024-08,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,requests/requests,69539,Memory leak in cluster,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-19 14:00:00+00:00,,2024-08-19 14:00:00+00:00,1,False,NONE,https://github.com/requests/requests/issues/69539,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,69044,CI failure on Windows,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-08-19 19:00:00+00:00,2024-09-13T19:00:00Z,2024-09-13 19:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69044,pandas,2024-08,['Docs'],1,58,134,140524,10,543,344,docs
+github,pandas-dev/pandas,69236,Docstring missing for heatmap,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-19 20:00:00+00:00,,2024-08-19 20:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69236,pandas,2024-08,['Bug'],1,58,134,140524,10,543,344,bug
+github,matplotlib/matplotlib,68876,Memory leak in merge,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Enhancement']",closed,completed,2024-08-19 21:00:00+00:00,2024-08-24T21:00:00Z,2024-08-24 21:00:00+00:00,5,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68876,matplotlib,2024-08,"['Enhancement', 'Enhancement']",2,39,107,99217,1,135,38,feature
+github,scikit-learn/scikit-learn,68624,Update dependency,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-20 05:00:00+00:00,,2024-08-20 05:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68624,scikit-learn,2024-08,['Documentation'],1,40,91,90174,1,70,17,docs
+github,numpy/numpy,68262,Regression in save since 1.0,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-20 06:00:00+00:00,2024-08-26T06:00:00Z,2024-08-26 06:00:00+00:00,4,False,NONE,https://github.com/numpy/numpy/issues/68262,,2024-08,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,69646,Update dependency,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-20 10:00:00+00:00,2024-09-09T10:00:00Z,2024-09-09 10:00:00+00:00,15,False,MEMBER,https://github.com/numpy/numpy/issues/69646,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69906,Unexpected read_csv behavior with NaN,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-20 11:00:00+00:00,2024-09-11T11:00:00Z,2024-09-11 11:00:00+00:00,12,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69906,matplotlib,2024-08,['Enhancement'],1,39,107,99217,1,135,38,feature
+github,scikit-learn/scikit-learn,68516,Add parameter to plot,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-20 16:00:00+00:00,2024-09-18T16:00:00Z,2024-09-18 16:00:00+00:00,3,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68516,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,requests/requests,69069,CI failure on Windows,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Question', 'Documentation']",closed,completed,2024-08-20 20:00:00+00:00,2024-09-01T20:00:00Z,2024-09-01 20:00:00+00:00,7,False,MEMBER,https://github.com/requests/requests/issues/69069,,2024-08,"['Question', 'Documentation']",2,0,0,0,0,0,0,docs
+github,numpy/numpy,69325,Unexpected cluster behavior with NaN,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-20 21:00:00+00:00,2024-09-15T21:00:00Z,2024-09-15 21:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69325,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,68590,Refactor load internals,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Bug']",closed,completed,2024-08-20 23:00:00+00:00,2024-08-30T23:00:00Z,2024-08-30 23:00:00+00:00,14,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68590,,2024-08,"['Maintenance', 'Bug']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69181,Support for scale in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-21 04:00:00+00:00,2024-08-26T04:00:00Z,2024-08-26 04:00:00+00:00,1,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69181,scikit-learn,2024-08,['Enhancement'],1,40,91,90174,1,70,17,feature
+github,scikit-learn/scikit-learn,69413,Optimize normalize for groupby,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Documentation']",closed,completed,2024-08-21 05:00:00+00:00,2024-08-27T05:00:00Z,2024-08-27 05:00:00+00:00,9,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69413,scikit-learn,2024-08,"['Bug', 'Documentation']",2,40,91,90174,1,70,17,bug
+github,numpy/numpy,68701,Fix typo in docs,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Documentation']",closed,completed,2024-08-21 08:00:00+00:00,2024-09-10T08:00:00Z,2024-09-10 08:00:00+00:00,9,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68701,,2024-08,"['Documentation', 'Documentation']",2,0,0,0,0,0,0,docs
+github,numpy/numpy,69790,TypeError in plot,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintenance']",closed,completed,2024-08-21 11:00:00+00:00,2024-09-11T11:00:00Z,2024-09-11 11:00:00+00:00,15,False,MEMBER,https://github.com/numpy/numpy/issues/69790,,2024-08,"['Enhancement', 'Maintenance']",2,0,0,0,0,0,0,feature
+github,numpy/numpy,69231,Fix typo in docs,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-21 11:00:00+00:00,,2024-08-21 11:00:00+00:00,9,False,NONE,https://github.com/numpy/numpy/issues/69231,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,68139,CI failure on Windows,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Documentation']",closed,completed,2024-08-22 01:00:00+00:00,2024-09-01T01:00:00Z,2024-09-01 01:00:00+00:00,1,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68139,matplotlib,2024-08,"['Bug', 'Documentation']",2,39,107,99217,1,135,38,bug
+github,pandas-dev/pandas,69762,RFC: fit API redesign,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-08-22 03:00:00+00:00,2024-09-19T03:00:00Z,2024-09-19 03:00:00+00:00,10,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69762,pandas,2024-08,['Docs'],1,58,134,140524,10,543,344,docs
+github,numpy/numpy,69295,Add parameter to scatter,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-22 04:00:00+00:00,,2024-08-22 04:00:00+00:00,3,False,MEMBER,https://github.com/numpy/numpy/issues/69295,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,69157,Add parameter to save,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-22 05:00:00+00:00,2024-09-03T05:00:00Z,2024-09-03 05:00:00+00:00,14,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69157,matplotlib,2024-08,['Maintenance'],1,39,107,99217,1,135,38,maintenance
+github,requests/requests,69230,Add parameter to groupby,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Question']",open,,2024-08-22 12:00:00+00:00,,2024-08-22 12:00:00+00:00,3,False,NONE,https://github.com/requests/requests/issues/69230,,2024-08,"['Documentation', 'Question']",2,0,0,0,0,0,0,docs
+github,numpy/numpy,69761,Fix typo in docs,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-22 19:00:00+00:00,2024-09-13T19:00:00Z,2024-09-13 19:00:00+00:00,9,False,MEMBER,https://github.com/numpy/numpy/issues/69761,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,requests/requests,69817,normalize is slow on large data,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-22 20:00:00+00:00,2024-08-28T20:00:00Z,2024-08-28 20:00:00+00:00,10,False,NONE,https://github.com/requests/requests/issues/69817,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69093,Memory leak in merge,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Enhancement']",open,,2024-08-23 08:00:00+00:00,,2024-08-23 08:00:00+00:00,14,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69093,scikit-learn,2024-08,"['Documentation', 'Enhancement']",2,40,91,90174,1,70,17,docs
+github,pandas-dev/pandas,68099,Regression in read_csv since 1.0,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'CI']",closed,completed,2024-08-24 06:00:00+00:00,2024-09-22T06:00:00Z,2024-09-22 06:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68099,pandas,2024-08,"['Enhancement', 'CI']",2,58,134,140524,10,543,344,feature
+github,pandas-dev/pandas,69227,save is slow on large data,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-24 12:00:00+00:00,2024-09-06T12:00:00Z,2024-09-06 12:00:00+00:00,6,False,NONE,https://github.com/pandas-dev/pandas/issues/69227,pandas,2024-08,['CI'],1,58,134,140524,10,543,344,maintenance
+github,pandas-dev/pandas,68464,CI failure on Windows,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-24 15:00:00+00:00,2024-09-09T15:00:00Z,2024-09-09 15:00:00+00:00,4,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68464,pandas,2024-08,['CI'],1,58,134,140524,10,543,344,maintenance
+github,requests/requests,69772,Memory leak in fit,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-24 22:00:00+00:00,2024-09-19T22:00:00Z,2024-09-19 22:00:00+00:00,2,False,NONE,https://github.com/requests/requests/issues/69772,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,69226,Crash in parse when passing None,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-25 15:00:00+00:00,2024-08-28T15:00:00Z,2024-08-28 15:00:00+00:00,7,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69226,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,scikit-learn/scikit-learn,69329,Optimize plot for groupby,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-25 21:00:00+00:00,2024-09-16T21:00:00Z,2024-09-16 21:00:00+00:00,4,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69329,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,matplotlib/matplotlib,68102,RFC: normalize API redesign,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-25 23:00:00+00:00,2024-09-21T23:00:00Z,2024-09-21 23:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68102,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,requests/requests,68079,TypeError in fit,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-26 00:00:00+00:00,2024-09-19T00:00:00Z,2024-09-19 00:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68079,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,68892,Unexpected save behavior with NaN,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-08-26 02:00:00+00:00,2024-09-19T02:00:00Z,2024-09-19 02:00:00+00:00,12,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68892,,2024-08,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,69907,Update dependency,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-27 02:00:00+00:00,2024-09-04T02:00:00Z,2024-09-04 02:00:00+00:00,12,False,MEMBER,https://github.com/numpy/numpy/issues/69907,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,requests/requests,69366,Refactor heatmap internals,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-27 08:00:00+00:00,,2024-08-27 08:00:00+00:00,13,False,MEMBER,https://github.com/requests/requests/issues/69366,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,requests/requests,68020,Support for scatter in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-08-27 19:00:00+00:00,,2024-08-27 19:00:00+00:00,7,False,NONE,https://github.com/requests/requests/issues/68020,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69089,Optimize save for groupby,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-27 20:00:00+00:00,2024-09-23T20:00:00Z,2024-09-23 20:00:00+00:00,3,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69089,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,requests/requests,68256,merge is slow on large data,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-27 23:00:00+00:00,2024-09-19T23:00:00Z,2024-09-19 23:00:00+00:00,8,False,NONE,https://github.com/requests/requests/issues/68256,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,68665,merge uses too much memory,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-28 01:00:00+00:00,2024-09-15T01:00:00Z,2024-09-15 01:00:00+00:00,14,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68665,pandas,2024-08,['Enhancement'],1,58,134,140524,10,543,344,feature
+github,pandas-dev/pandas,68610,Support for load in new API,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-28 08:00:00+00:00,2024-09-15T08:00:00Z,2024-09-15 08:00:00+00:00,10,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68610,pandas,2024-08,['CI'],1,58,134,140524,10,543,344,maintenance
+github,requests/requests,68520,Support for transform in new API,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-28 12:00:00+00:00,2024-09-23T12:00:00Z,2024-09-23 12:00:00+00:00,9,False,MEMBER,https://github.com/requests/requests/issues/68520,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69937,Tutorial example outdated,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-28 15:00:00+00:00,2024-09-03T15:00:00Z,2024-09-03 15:00:00+00:00,8,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69937,scikit-learn,2024-08,['Bug'],1,40,91,90174,1,70,17,bug
+github,numpy/numpy,68965,Crash in groupby when passing None,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-28 23:00:00+00:00,2024-09-25T23:00:00Z,2024-09-25 23:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68965,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,68372,Memory leak in groupby,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-08-28 23:00:00+00:00,2024-09-27T23:00:00Z,2024-09-27 23:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68372,matplotlib,2024-08,['Performance'],1,39,107,99217,1,135,38,performance
+github,scikit-learn/scikit-learn,68845,Memory leak in concat,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-29 03:00:00+00:00,2024-09-28T03:00:00Z,2024-09-28 03:00:00+00:00,6,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68845,scikit-learn,2024-08,['Documentation'],1,40,91,90174,1,70,17,docs
+github,requests/requests,68843,RFC: concat API redesign,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-29 09:00:00+00:00,2024-09-08T09:00:00Z,2024-09-08 09:00:00+00:00,11,False,MEMBER,https://github.com/requests/requests/issues/68843,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,68916,Crash in load when passing None,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-29 19:00:00+00:00,2024-09-14T19:00:00Z,2024-09-14 19:00:00+00:00,15,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68916,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,numpy/numpy,69592,CI failure on Windows,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-29 19:00:00+00:00,2024-09-01T19:00:00Z,2024-09-01 19:00:00+00:00,7,False,NONE,https://github.com/numpy/numpy/issues/69592,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69008,CI failure on Windows,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-29 19:00:00+00:00,2024-09-17T19:00:00Z,2024-09-17 19:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69008,matplotlib,2024-08,['CI'],1,39,107,99217,1,135,38,maintenance
+github,matplotlib/matplotlib,69941,TypeError in concat,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-30 17:00:00+00:00,2024-09-13T17:00:00Z,2024-09-13 17:00:00+00:00,10,False,NONE,https://github.com/matplotlib/matplotlib/issues/69941,matplotlib,2024-08,['CI'],1,39,107,99217,1,135,38,maintenance
+github,matplotlib/matplotlib,69035,CI failure on Windows,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-30 18:00:00+00:00,2024-09-27T18:00:00Z,2024-09-27 18:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69035,matplotlib,2024-08,['Bug'],1,39,107,99217,1,135,38,bug
+github,matplotlib/matplotlib,68904,Crash in scatter when passing None,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-08-31 04:00:00+00:00,2024-09-11T04:00:00Z,2024-09-11 04:00:00+00:00,12,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68904,matplotlib,2024-08,['CI'],1,39,107,99217,1,135,38,maintenance
+github,numpy/numpy,69472,Optimize scatter for groupby,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-08-31 04:00:00+00:00,2024-09-13T04:00:00Z,2024-09-13 04:00:00+00:00,11,False,NONE,https://github.com/numpy/numpy/issues/69472,,2024-08,['Enhancement'],1,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,69459,Add parameter to read_csv,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-08-31 09:00:00+00:00,2024-09-25T09:00:00Z,2024-09-25 09:00:00+00:00,7,False,NONE,https://github.com/matplotlib/matplotlib/issues/69459,matplotlib,2024-08,['Documentation'],1,39,107,99217,1,135,38,docs
+github,matplotlib/matplotlib,68084,CI failure on Windows,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Enhancement']",closed,completed,2024-08-31 14:00:00+00:00,2024-09-09T14:00:00Z,2024-09-09 14:00:00+00:00,7,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68084,matplotlib,2024-08,"['Documentation', 'Enhancement']",2,39,107,99217,1,135,38,docs
+github,requests/requests,69384,Optimize transform for groupby,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-08-31 21:00:00+00:00,2024-09-01T21:00:00Z,2024-09-01 21:00:00+00:00,15,False,MEMBER,https://github.com/requests/requests/issues/69384,,2024-08,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69399,Fix typo in docs,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-08-31 22:00:00+00:00,,2024-08-31 22:00:00+00:00,0,False,NONE,https://github.com/matplotlib/matplotlib/issues/69399,matplotlib,2024-08,['Enhancement'],1,39,107,99217,1,135,38,feature
+github,numpy/numpy,69291,Fix typo in docs,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-08-31 23:00:00+00:00,,2024-08-31 23:00:00+00:00,4,False,MEMBER,https://github.com/numpy/numpy/issues/69291,,2024-08,['Documentation'],1,0,0,0,0,0,0,docs
+github,scikit-learn/scikit-learn,69113,Add parameter to merge,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-01 02:00:00+00:00,2024-09-15T02:00:00Z,2024-09-15 02:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69113,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,pandas-dev/pandas,69813,Tutorial example outdated,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Enhancement']",closed,completed,2024-09-01 04:00:00+00:00,2024-09-21T04:00:00Z,2024-09-21 04:00:00+00:00,13,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69813,pandas,2024-09,"['Maintenance', 'Enhancement']",2,37,96,100905,10,29,8,feature
+github,pandas-dev/pandas,68532,Docstring missing for load,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-09-01 09:00:00+00:00,2024-10-01T09:00:00Z,2024-10-01 09:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68532,pandas,2024-09,['CI'],1,37,96,100905,10,29,8,maintenance
+github,matplotlib/matplotlib,69563,parse is slow on large data,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-09-01 09:00:00+00:00,2024-09-15T09:00:00Z,2024-09-15 09:00:00+00:00,9,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69563,matplotlib,2024-09,['Performance'],1,50,130,121291,1,177,54,performance
+github,pandas-dev/pandas,69195,Optimize plot for groupby,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Docs', 'Enhancement']",closed,completed,2024-09-01 15:00:00+00:00,2024-09-05T15:00:00Z,2024-09-05 15:00:00+00:00,1,False,NONE,https://github.com/pandas-dev/pandas/issues/69195,pandas,2024-09,"['Docs', 'Enhancement']",2,37,96,100905,10,29,8,docs
+github,scikit-learn/scikit-learn,68205,Regression in scatter since 1.0,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Good First Issue']",open,,2024-09-01 23:00:00+00:00,,2024-09-01 23:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68205,scikit-learn,2024-09,"['Performance', 'Good First Issue']",2,49,128,137462,1,9,2,performance
+github,pandas-dev/pandas,69796,TypeError in parse,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-02 07:00:00+00:00,2024-09-25T07:00:00Z,2024-09-25 07:00:00+00:00,12,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69796,pandas,2024-09,['Bug'],1,37,96,100905,10,29,8,bug
+github,requests/requests,68112,Docstring missing for parse,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-09-02 07:00:00+00:00,2024-09-20T07:00:00Z,2024-09-20 07:00:00+00:00,7,False,MEMBER,https://github.com/requests/requests/issues/68112,,2024-09,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,requests/requests,68291,Optimize heatmap for groupby,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Documentation']",closed,completed,2024-09-02 16:00:00+00:00,2024-09-24T16:00:00Z,2024-09-24 16:00:00+00:00,6,False,MEMBER,https://github.com/requests/requests/issues/68291,,2024-09,"['Enhancement', 'Documentation']",2,0,0,0,0,0,0,docs
+github,requests/requests,68277,Crash in normalize when passing None,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-02 17:00:00+00:00,,2024-09-02 17:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68277,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,68534,Memory leak in plot,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-03 03:00:00+00:00,2024-10-02T03:00:00Z,2024-10-02 03:00:00+00:00,11,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68534,matplotlib,2024-09,['Bug'],1,50,130,121291,1,177,54,bug
+github,matplotlib/matplotlib,69602,CI failure on Windows,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-03 05:00:00+00:00,2024-09-17T05:00:00Z,2024-09-17 05:00:00+00:00,4,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69602,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,numpy/numpy,69598,parse is slow on large data,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-03 12:00:00+00:00,2024-09-29T12:00:00Z,2024-09-29 12:00:00+00:00,3,False,NONE,https://github.com/numpy/numpy/issues/69598,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,69479,Optimize transform for groupby,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Enhancement']",closed,completed,2024-09-03 12:00:00+00:00,2024-09-10T12:00:00Z,2024-09-10 12:00:00+00:00,13,False,NONE,https://github.com/numpy/numpy/issues/69479,,2024-09,"['Maintenance', 'Enhancement']",2,0,0,0,0,0,0,feature
+github,numpy/numpy,68606,Optimize concat for groupby,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Maintenance']",closed,completed,2024-09-03 21:00:00+00:00,2024-09-14T21:00:00Z,2024-09-14 21:00:00+00:00,1,False,NONE,https://github.com/numpy/numpy/issues/68606,,2024-09,"['Bug', 'Maintenance']",2,0,0,0,0,0,0,bug
+github,requests/requests,68356,Docstring missing for read_csv,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Question']",closed,completed,2024-09-03 22:00:00+00:00,2024-09-21T22:00:00Z,2024-09-21 22:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68356,,2024-09,"['Bug', 'Question']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,69767,RFC: parse API redesign,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Bug']",closed,completed,2024-09-04 03:00:00+00:00,2024-10-04T03:00:00Z,2024-10-04 03:00:00+00:00,3,False,MEMBER,https://github.com/numpy/numpy/issues/69767,,2024-09,"['Maintenance', 'Bug']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,69912,Support for scale in new API,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Performance']",closed,completed,2024-09-04 03:00:00+00:00,2024-09-23T03:00:00Z,2024-09-23 03:00:00+00:00,9,False,MEMBER,https://github.com/numpy/numpy/issues/69912,,2024-09,"['Documentation', 'Performance']",2,0,0,0,0,0,0,performance
+github,matplotlib/matplotlib,69176,load is slow on large data,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-09-04 09:00:00+00:00,,2024-09-04 09:00:00+00:00,6,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69176,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,numpy/numpy,69839,Crash in parse when passing None,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Performance']",closed,completed,2024-09-04 14:00:00+00:00,2024-09-24T14:00:00Z,2024-09-24 14:00:00+00:00,10,False,MEMBER,https://github.com/numpy/numpy/issues/69839,,2024-09,"['Bug', 'Performance']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69653,Add parameter to scale,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintainer']",closed,completed,2024-09-04 18:00:00+00:00,2024-09-10T18:00:00Z,2024-09-10 18:00:00+00:00,12,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69653,scikit-learn,2024-09,"['Enhancement', 'Maintainer']",2,49,128,137462,1,9,2,feature
+github,numpy/numpy,68901,concat is slow on large data,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-04 21:00:00+00:00,2024-09-06T21:00:00Z,2024-09-06 21:00:00+00:00,7,False,MEMBER,https://github.com/numpy/numpy/issues/68901,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,requests/requests,69248,Optimize parse for groupby,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-04 22:00:00+00:00,,2024-09-04 22:00:00+00:00,8,False,MEMBER,https://github.com/requests/requests/issues/69248,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,scikit-learn/scikit-learn,69362,Regression in save since 1.0,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintainer', 'Bug']",closed,completed,2024-09-05 00:00:00+00:00,2024-10-04T00:00:00Z,2024-10-04 00:00:00+00:00,10,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69362,scikit-learn,2024-09,"['Maintainer', 'Bug']",2,49,128,137462,1,9,2,bug
+github,requests/requests,69712,Support for normalize in new API,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-05 11:00:00+00:00,,2024-09-05 11:00:00+00:00,10,False,NONE,https://github.com/requests/requests/issues/69712,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,69433,RFC: fit API redesign,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-05 16:00:00+00:00,2024-10-04T16:00:00Z,2024-10-04 16:00:00+00:00,14,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69433,pandas,2024-09,['Enhancement'],1,37,96,100905,10,29,8,feature
+github,numpy/numpy,69523,Unexpected scatter behavior with NaN,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-05 19:00:00+00:00,2024-09-11T19:00:00Z,2024-09-11 19:00:00+00:00,14,False,MEMBER,https://github.com/numpy/numpy/issues/69523,,2024-09,['Bug'],1,0,0,0,0,0,0,bug
+github,numpy/numpy,69979,RFC: normalize API redesign,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-06 04:00:00+00:00,2024-09-13T04:00:00Z,2024-09-13 04:00:00+00:00,1,False,MEMBER,https://github.com/numpy/numpy/issues/69979,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,69318,load uses too much memory,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-09-06 07:00:00+00:00,,2024-09-06 07:00:00+00:00,0,False,NONE,https://github.com/numpy/numpy/issues/69318,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,matplotlib/matplotlib,69312,transform uses too much memory,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-09-06 08:00:00+00:00,,2024-09-06 08:00:00+00:00,11,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69312,matplotlib,2024-09,['Bug'],1,50,130,121291,1,177,54,bug
+github,requests/requests,69749,RFC: cluster API redesign,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-06 10:00:00+00:00,2024-10-04T10:00:00Z,2024-10-04 10:00:00+00:00,2,False,MEMBER,https://github.com/requests/requests/issues/69749,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,requests/requests,69946,Optimize plot for groupby,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Question']",closed,completed,2024-09-07 03:00:00+00:00,2024-09-19T03:00:00Z,2024-09-19 03:00:00+00:00,14,False,MEMBER,https://github.com/requests/requests/issues/69946,,2024-09,"['Enhancement', 'Question']",2,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,68727,Regression in parse since 1.0,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-07 09:00:00+00:00,2024-10-07T09:00:00Z,2024-10-07 09:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68727,matplotlib,2024-09,['Enhancement'],1,50,130,121291,1,177,54,feature
+github,pandas-dev/pandas,69066,Optimize cluster for groupby,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Typing', 'Bug']",closed,completed,2024-09-08 00:00:00+00:00,2024-09-24T00:00:00Z,2024-09-24 00:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69066,pandas,2024-09,"['Typing', 'Bug']",2,37,96,100905,10,29,8,bug
+github,matplotlib/matplotlib,69340,Tutorial example outdated,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-08 04:00:00+00:00,2024-10-08T04:00:00Z,2024-10-08 04:00:00+00:00,14,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69340,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,numpy/numpy,69451,concat is slow on large data,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-09-08 06:00:00+00:00,2024-09-14T06:00:00Z,2024-09-14 06:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69451,,2024-09,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68228,CI failure on Windows,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'CI']",closed,completed,2024-09-08 08:00:00+00:00,2024-09-16T08:00:00Z,2024-09-16 08:00:00+00:00,15,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68228,pandas,2024-09,"['Bug', 'CI']",2,37,96,100905,10,29,8,bug
+github,pandas-dev/pandas,68220,Fix typo in docs,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Performance']",closed,completed,2024-09-08 15:00:00+00:00,2024-10-04T15:00:00Z,2024-10-04 15:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68220,pandas,2024-09,"['Enhancement', 'Performance']",2,37,96,100905,10,29,8,performance
+github,numpy/numpy,69376,Unexpected heatmap behavior with NaN,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-08 21:00:00+00:00,2024-09-26T21:00:00Z,2024-09-26 21:00:00+00:00,15,False,NONE,https://github.com/numpy/numpy/issues/69376,,2024-09,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69052,Support for plot in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-09 19:00:00+00:00,2024-09-19T19:00:00Z,2024-09-19 19:00:00+00:00,14,False,NONE,https://github.com/matplotlib/matplotlib/issues/69052,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,requests/requests,68233,Docstring missing for parse,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-09-09 21:00:00+00:00,,2024-09-09 21:00:00+00:00,13,False,MEMBER,https://github.com/requests/requests/issues/68233,,2024-09,['Bug'],1,0,0,0,0,0,0,bug
+github,requests/requests,69038,Support for groupby in new API,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Question', 'Enhancement']",closed,completed,2024-09-10 06:00:00+00:00,2024-09-17T06:00:00Z,2024-09-17 06:00:00+00:00,9,False,MEMBER,https://github.com/requests/requests/issues/69038,,2024-09,"['Question', 'Enhancement']",2,0,0,0,0,0,0,feature
+github,scikit-learn/scikit-learn,68485,Regression in transform since 1.0,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Good First Issue', 'Bug']",closed,completed,2024-09-10 14:00:00+00:00,2024-09-20T14:00:00Z,2024-09-20 14:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68485,scikit-learn,2024-09,"['Good First Issue', 'Bug']",2,49,128,137462,1,9,2,bug
+github,pandas-dev/pandas,68382,Support for plot in new API,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-10 17:00:00+00:00,2024-09-16T17:00:00Z,2024-09-16 17:00:00+00:00,9,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68382,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,matplotlib/matplotlib,68677,Add parameter to scale,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-09-10 21:00:00+00:00,2024-09-22T21:00:00Z,2024-09-22 21:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68677,matplotlib,2024-09,['CI'],1,50,130,121291,1,177,54,maintenance
+github,pandas-dev/pandas,68235,Tutorial example outdated,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Maintenance']",open,,2024-09-11 03:00:00+00:00,,2024-09-11 03:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68235,pandas,2024-09,"['Maintenance', 'Maintenance']",2,37,96,100905,10,29,8,maintenance
+github,pandas-dev/pandas,69659,Fix typo in docs,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Docs', 'Bug']",closed,completed,2024-09-11 06:00:00+00:00,2024-10-06T06:00:00Z,2024-10-06 06:00:00+00:00,6,False,NONE,https://github.com/pandas-dev/pandas/issues/69659,pandas,2024-09,"['Docs', 'Bug']",2,37,96,100905,10,29,8,bug
+github,matplotlib/matplotlib,68768,TypeError in load,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Bug']",closed,completed,2024-09-11 06:00:00+00:00,2024-10-01T06:00:00Z,2024-10-01 06:00:00+00:00,10,False,NONE,https://github.com/matplotlib/matplotlib/issues/68768,matplotlib,2024-09,"['Maintenance', 'Bug']",2,50,130,121291,1,177,54,bug
+github,numpy/numpy,69855,Support for merge in new API,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-11 11:00:00+00:00,,2024-09-11 11:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69855,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,68223,Docstring missing for load,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-09-11 11:00:00+00:00,,2024-09-11 11:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68223,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,pandas-dev/pandas,69547,RFC: scale API redesign,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'CI']",closed,completed,2024-09-11 17:00:00+00:00,2024-09-21T17:00:00Z,2024-09-21 17:00:00+00:00,13,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69547,pandas,2024-09,"['Performance', 'CI']",2,37,96,100905,10,29,8,performance
+github,requests/requests,68770,fit is slow on large data,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-12 05:00:00+00:00,2024-09-24T05:00:00Z,2024-09-24 05:00:00+00:00,4,False,MEMBER,https://github.com/requests/requests/issues/68770,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,68525,Refactor fit internals,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-12 07:00:00+00:00,2024-09-25T07:00:00Z,2024-09-25 07:00:00+00:00,6,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68525,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,pandas-dev/pandas,69558,Unexpected transform behavior with NaN,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-12 11:00:00+00:00,2024-10-08T11:00:00Z,2024-10-08 11:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69558,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,pandas-dev/pandas,69930,Optimize parse for groupby,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-09-13 17:00:00+00:00,2024-09-16T17:00:00Z,2024-09-16 17:00:00+00:00,1,False,NONE,https://github.com/pandas-dev/pandas/issues/69930,pandas,2024-09,['Performance'],1,37,96,100905,10,29,8,performance
+github,numpy/numpy,68870,Crash in load when passing None,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintenance']",closed,completed,2024-09-14 02:00:00+00:00,2024-10-08T02:00:00Z,2024-10-08 02:00:00+00:00,0,False,NONE,https://github.com/numpy/numpy/issues/68870,,2024-09,"['Enhancement', 'Maintenance']",2,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,69098,Refactor save internals,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-14 03:00:00+00:00,2024-10-09T03:00:00Z,2024-10-09 03:00:00+00:00,0,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69098,matplotlib,2024-09,['Bug'],1,50,130,121291,1,177,54,bug
+github,scikit-learn/scikit-learn,69197,fit uses too much memory,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-14 03:00:00+00:00,2024-10-11T03:00:00Z,2024-10-11 03:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69197,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,numpy/numpy,69076,RFC: cluster API redesign,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Performance']",open,,2024-09-14 18:00:00+00:00,,2024-09-14 18:00:00+00:00,9,False,NONE,https://github.com/numpy/numpy/issues/69076,,2024-09,"['Maintenance', 'Performance']",2,0,0,0,0,0,0,performance
+github,pandas-dev/pandas,68388,Unexpected read_csv behavior with NaN,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-09-14 20:00:00+00:00,2024-09-24T20:00:00Z,2024-09-24 20:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68388,pandas,2024-09,['CI'],1,37,96,100905,10,29,8,maintenance
+github,matplotlib/matplotlib,68966,Support for merge in new API,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Performance']",closed,completed,2024-09-15 04:00:00+00:00,2024-10-06T04:00:00Z,2024-10-06 04:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68966,matplotlib,2024-09,"['Bug', 'Performance']",2,50,130,121291,1,177,54,bug
+github,numpy/numpy,69308,CI failure on Windows,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-09-15 05:00:00+00:00,2024-09-27T05:00:00Z,2024-09-27 05:00:00+00:00,13,False,NONE,https://github.com/numpy/numpy/issues/69308,,2024-09,['Performance'],1,0,0,0,0,0,0,performance
+github,matplotlib/matplotlib,69811,Memory leak in plot,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-15 06:00:00+00:00,2024-09-20T06:00:00Z,2024-09-20 06:00:00+00:00,10,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69811,matplotlib,2024-09,['Bug'],1,50,130,121291,1,177,54,bug
+github,numpy/numpy,69228,Refactor plot internals,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-09-15 10:00:00+00:00,2024-09-21T10:00:00Z,2024-09-21 10:00:00+00:00,6,False,MEMBER,https://github.com/numpy/numpy/issues/69228,,2024-09,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,69283,Memory leak in load,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-15 12:00:00+00:00,,2024-09-15 12:00:00+00:00,1,False,NONE,https://github.com/pandas-dev/pandas/issues/69283,pandas,2024-09,['Enhancement'],1,37,96,100905,10,29,8,feature
+github,pandas-dev/pandas,69015,Docstring missing for transform,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-15 14:00:00+00:00,2024-10-15T14:00:00Z,2024-10-15 14:00:00+00:00,9,False,NONE,https://github.com/pandas-dev/pandas/issues/69015,pandas,2024-09,['Bug'],1,37,96,100905,10,29,8,bug
+github,pandas-dev/pandas,69989,Refactor concat internals,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-09-16 03:00:00+00:00,,2024-09-16 03:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69989,pandas,2024-09,['Maintenance'],1,37,96,100905,10,29,8,maintenance
+github,scikit-learn/scikit-learn,69587,Optimize load for groupby,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Performance']",closed,completed,2024-09-16 03:00:00+00:00,2024-10-03T03:00:00Z,2024-10-03 03:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69587,scikit-learn,2024-09,"['Bug', 'Performance']",2,49,128,137462,1,9,2,bug
+github,numpy/numpy,68994,Update dependency,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Performance']",closed,completed,2024-09-16 07:00:00+00:00,2024-09-30T07:00:00Z,2024-09-30 07:00:00+00:00,9,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68994,,2024-09,"['Bug', 'Performance']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68954,Add parameter to parse,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-16 10:00:00+00:00,2024-10-07T10:00:00Z,2024-10-07 10:00:00+00:00,2,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68954,pandas,2024-09,['Bug'],1,37,96,100905,10,29,8,bug
+github,requests/requests,68823,Optimize groupby for groupby,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-09-16 11:00:00+00:00,2024-10-03T11:00:00Z,2024-10-03 11:00:00+00:00,14,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68823,,2024-09,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69091,Fix typo in docs,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Performance']",closed,completed,2024-09-16 14:00:00+00:00,2024-10-15T14:00:00Z,2024-10-15 14:00:00+00:00,1,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69091,matplotlib,2024-09,"['Enhancement', 'Performance']",2,50,130,121291,1,177,54,performance
+github,scikit-learn/scikit-learn,69496,Support for normalize in new API,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-16 17:00:00+00:00,2024-09-17T17:00:00Z,2024-09-17 17:00:00+00:00,10,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69496,scikit-learn,2024-09,['Bug'],1,49,128,137462,1,9,2,bug
+github,pandas-dev/pandas,69860,Tutorial example outdated,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-16 17:00:00+00:00,2024-10-14T17:00:00Z,2024-10-14 17:00:00+00:00,1,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69860,pandas,2024-09,['Maintenance'],1,37,96,100905,10,29,8,maintenance
+github,matplotlib/matplotlib,68295,Crash in cluster when passing None,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-16 19:00:00+00:00,2024-10-11T19:00:00Z,2024-10-11 19:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68295,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,scikit-learn/scikit-learn,68231,CI failure on Windows,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-17 00:00:00+00:00,2024-10-12T00:00:00Z,2024-10-12 00:00:00+00:00,9,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68231,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,pandas-dev/pandas,69171,Crash in heatmap when passing None,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-09-17 07:00:00+00:00,2024-10-06T07:00:00Z,2024-10-06 07:00:00+00:00,15,False,NONE,https://github.com/pandas-dev/pandas/issues/69171,pandas,2024-09,['CI'],1,37,96,100905,10,29,8,maintenance
+github,requests/requests,68651,Add parameter to parse,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-17 13:00:00+00:00,2024-10-12T13:00:00Z,2024-10-12 13:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68651,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,scikit-learn/scikit-learn,68088,Memory leak in normalize,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-09-17 14:00:00+00:00,,2024-09-17 14:00:00+00:00,10,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68088,scikit-learn,2024-09,['Documentation'],1,49,128,137462,1,9,2,docs
+github,requests/requests,69830,Support for load in new API,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-17 17:00:00+00:00,2024-10-06T17:00:00Z,2024-10-06 17:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/requests/requests/issues/69830,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,requests/requests,68538,TypeError in normalize,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-09-17 19:00:00+00:00,2024-09-20T19:00:00Z,2024-09-20 19:00:00+00:00,2,False,NONE,https://github.com/requests/requests/issues/68538,,2024-09,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,68098,Add parameter to cluster,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Documentation']",closed,completed,2024-09-17 23:00:00+00:00,2024-10-06T23:00:00Z,2024-10-06 23:00:00+00:00,6,False,NONE,https://github.com/numpy/numpy/issues/68098,,2024-09,"['Performance', 'Documentation']",2,0,0,0,0,0,0,performance
+github,scikit-learn/scikit-learn,69922,groupby is slow on large data,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-17 23:00:00+00:00,,2024-09-17 23:00:00+00:00,2,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69922,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,scikit-learn/scikit-learn,69611,Refactor parse internals,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Maintainer']",closed,completed,2024-09-18 02:00:00+00:00,2024-10-05T02:00:00Z,2024-10-05 02:00:00+00:00,7,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69611,scikit-learn,2024-09,"['Documentation', 'Maintainer']",2,49,128,137462,1,9,2,docs
+github,scikit-learn/scikit-learn,68374,CI failure on Windows,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-18 03:00:00+00:00,2024-10-13T03:00:00Z,2024-10-13 03:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68374,scikit-learn,2024-09,['Documentation'],1,49,128,137462,1,9,2,docs
+github,numpy/numpy,69142,Unexpected plot behavior with NaN,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Enhancement']",closed,completed,2024-09-18 05:00:00+00:00,2024-10-13T05:00:00Z,2024-10-13 05:00:00+00:00,8,False,MEMBER,https://github.com/numpy/numpy/issues/69142,,2024-09,"['Performance', 'Enhancement']",2,0,0,0,0,0,0,performance
+github,matplotlib/matplotlib,68324,CI failure on Windows,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-09-18 10:00:00+00:00,,2024-09-18 10:00:00+00:00,14,False,NONE,https://github.com/matplotlib/matplotlib/issues/68324,matplotlib,2024-09,['Performance'],1,50,130,121291,1,177,54,performance
+github,numpy/numpy,68447,TypeError in fit,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-09-18 10:00:00+00:00,,2024-09-18 10:00:00+00:00,8,False,MEMBER,https://github.com/numpy/numpy/issues/68447,,2024-09,['Performance'],1,0,0,0,0,0,0,performance
+github,numpy/numpy,69810,TypeError in parse,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-09-18 14:00:00+00:00,,2024-09-18 14:00:00+00:00,4,False,MEMBER,https://github.com/numpy/numpy/issues/69810,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,69216,Crash in load when passing None,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-09-18 20:00:00+00:00,,2024-09-18 20:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69216,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,requests/requests,69327,read_csv uses too much memory,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-19 03:00:00+00:00,2024-10-03T03:00:00Z,2024-10-03 03:00:00+00:00,14,False,MEMBER,https://github.com/requests/requests/issues/69327,,2024-09,['Bug'],1,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68019,CI failure on Windows,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-09-19 03:00:00+00:00,,2024-09-19 03:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68019,pandas,2024-09,['Bug'],1,37,96,100905,10,29,8,bug
+github,scikit-learn/scikit-learn,69244,Crash in merge when passing None,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Maintainer']",closed,completed,2024-09-19 17:00:00+00:00,2024-10-15T17:00:00Z,2024-10-15 17:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69244,scikit-learn,2024-09,"['Bug', 'Maintainer']",2,49,128,137462,1,9,2,bug
+github,pandas-dev/pandas,68345,Support for heatmap in new API,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-09-20 02:00:00+00:00,,2024-09-20 02:00:00+00:00,5,False,NONE,https://github.com/pandas-dev/pandas/issues/68345,pandas,2024-09,['Performance'],1,37,96,100905,10,29,8,performance
+github,matplotlib/matplotlib,69397,Regression in scatter since 1.0,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],open,,2024-09-20 06:00:00+00:00,,2024-09-20 06:00:00+00:00,3,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69397,matplotlib,2024-09,['CI'],1,50,130,121291,1,177,54,maintenance
+github,requests/requests,69836,Add parameter to normalize,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-20 14:00:00+00:00,2024-09-30T14:00:00Z,2024-09-30 14:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/requests/requests/issues/69836,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,68932,TypeError in merge,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-09-20 17:00:00+00:00,,2024-09-20 17:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68932,,2024-09,['Performance'],1,0,0,0,0,0,0,performance
+github,matplotlib/matplotlib,69838,Support for groupby in new API,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-20 17:00:00+00:00,2024-09-28T17:00:00Z,2024-09-28 17:00:00+00:00,3,False,NONE,https://github.com/matplotlib/matplotlib/issues/69838,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,requests/requests,69017,RFC: parse API redesign,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-21 04:00:00+00:00,2024-10-07T04:00:00Z,2024-10-07 04:00:00+00:00,7,False,MEMBER,https://github.com/requests/requests/issues/69017,,2024-09,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,68556,RFC: concat API redesign,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['CI', 'CI']",open,,2024-09-21 09:00:00+00:00,,2024-09-21 09:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68556,matplotlib,2024-09,"['CI', 'CI']",2,50,130,121291,1,177,54,maintenance
+github,matplotlib/matplotlib,68858,Crash in concat when passing None,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-21 12:00:00+00:00,2024-10-20T12:00:00Z,2024-10-20 12:00:00+00:00,11,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68858,matplotlib,2024-09,['Enhancement'],1,50,130,121291,1,177,54,feature
+github,scikit-learn/scikit-learn,68741,Memory leak in cluster,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-21 13:00:00+00:00,2024-10-06T13:00:00Z,2024-10-06 13:00:00+00:00,6,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68741,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,numpy/numpy,68338,CI failure on Windows,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Enhancement']",open,,2024-09-21 16:00:00+00:00,,2024-09-21 16:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68338,,2024-09,"['Maintenance', 'Enhancement']",2,0,0,0,0,0,0,feature
+github,numpy/numpy,68428,Add parameter to heatmap,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Maintenance']",closed,completed,2024-09-22 07:00:00+00:00,2024-09-23T07:00:00Z,2024-09-23 07:00:00+00:00,3,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68428,,2024-09,"['Documentation', 'Maintenance']",2,0,0,0,0,0,0,docs
+github,pandas-dev/pandas,68239,Memory leak in merge,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-22 12:00:00+00:00,2024-10-16T12:00:00Z,2024-10-16 12:00:00+00:00,5,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68239,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,scikit-learn/scikit-learn,69073,Unexpected read_csv behavior with NaN,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Documentation']",closed,completed,2024-09-22 23:00:00+00:00,2024-10-03T23:00:00Z,2024-10-03 23:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69073,scikit-learn,2024-09,"['Bug', 'Documentation']",2,49,128,137462,1,9,2,bug
+github,pandas-dev/pandas,69591,Fix typo in docs,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-09-23 09:00:00+00:00,,2024-09-23 09:00:00+00:00,1,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69591,pandas,2024-09,['Performance'],1,37,96,100905,10,29,8,performance
+github,matplotlib/matplotlib,68953,CI failure on Windows,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-23 10:00:00+00:00,2024-10-11T10:00:00Z,2024-10-11 10:00:00+00:00,1,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68953,matplotlib,2024-09,['Bug'],1,50,130,121291,1,177,54,bug
+github,scikit-learn/scikit-learn,69723,Add parameter to read_csv,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-23 13:00:00+00:00,,2024-09-23 13:00:00+00:00,14,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/69723,scikit-learn,2024-09,['Enhancement'],1,49,128,137462,1,9,2,feature
+github,numpy/numpy,69415,Add parameter to concat,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Enhancement']",closed,completed,2024-09-23 20:00:00+00:00,2024-10-12T20:00:00Z,2024-10-12 20:00:00+00:00,10,False,NONE,https://github.com/numpy/numpy/issues/69415,,2024-09,"['Enhancement', 'Enhancement']",2,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,69298,Memory leak in save,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-23 23:00:00+00:00,2024-10-04T23:00:00Z,2024-10-04 23:00:00+00:00,6,False,NONE,https://github.com/matplotlib/matplotlib/issues/69298,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,matplotlib/matplotlib,68486,Unexpected normalize behavior with NaN,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-09-24 06:00:00+00:00,,2024-09-24 06:00:00+00:00,13,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68486,matplotlib,2024-09,['Documentation'],1,50,130,121291,1,177,54,docs
+github,numpy/numpy,69526,TypeError in parse,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Maintenance']",closed,completed,2024-09-24 08:00:00+00:00,2024-10-14T08:00:00Z,2024-10-14 08:00:00+00:00,4,False,MEMBER,https://github.com/numpy/numpy/issues/69526,,2024-09,"['Maintenance', 'Maintenance']",2,0,0,0,0,0,0,maintenance
+github,matplotlib/matplotlib,68111,Crash in scatter when passing None,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-09-24 09:00:00+00:00,,2024-09-24 09:00:00+00:00,9,False,NONE,https://github.com/matplotlib/matplotlib/issues/68111,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,requests/requests,68280,Add parameter to plot,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-25 03:00:00+00:00,2024-10-25T03:00:00Z,2024-10-25 03:00:00+00:00,0,False,MEMBER,https://github.com/requests/requests/issues/68280,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,68308,CI failure on Windows,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-25 07:00:00+00:00,2024-10-25T07:00:00Z,2024-10-25 07:00:00+00:00,13,False,MEMBER,https://github.com/numpy/numpy/issues/68308,,2024-09,['Documentation'],1,0,0,0,0,0,0,docs
+github,numpy/numpy,69530,Add parameter to scatter,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-25 07:00:00+00:00,2024-10-04T07:00:00Z,2024-10-04 07:00:00+00:00,13,False,NONE,https://github.com/numpy/numpy/issues/69530,,2024-09,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,numpy/numpy,68503,save uses too much memory,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-25 08:00:00+00:00,2024-09-27T08:00:00Z,2024-09-27 08:00:00+00:00,7,False,NONE,https://github.com/numpy/numpy/issues/68503,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,numpy/numpy,68164,Memory leak in cluster,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-09-25 15:00:00+00:00,2024-10-06T15:00:00Z,2024-10-06 15:00:00+00:00,10,False,MEMBER,https://github.com/numpy/numpy/issues/68164,,2024-09,['Performance'],1,0,0,0,0,0,0,performance
+github,pandas-dev/pandas,69034,RFC: save API redesign,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-25 16:00:00+00:00,2024-09-30T16:00:00Z,2024-09-30 16:00:00+00:00,3,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69034,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,requests/requests,68440,Refactor fit internals,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Bug']",open,,2024-09-26 06:00:00+00:00,,2024-09-26 06:00:00+00:00,3,False,MEMBER,https://github.com/requests/requests/issues/68440,,2024-09,"['Enhancement', 'Bug']",2,0,0,0,0,0,0,bug
+github,requests/requests,69630,Support for heatmap in new API,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Enhancement']",open,,2024-09-26 07:00:00+00:00,,2024-09-26 07:00:00+00:00,2,False,MEMBER,https://github.com/requests/requests/issues/69630,,2024-09,"['Enhancement', 'Enhancement']",2,0,0,0,0,0,0,feature
+github,requests/requests,68771,Memory leak in read_csv,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Bug']",closed,completed,2024-09-27 00:00:00+00:00,2024-10-10T00:00:00Z,2024-10-10 00:00:00+00:00,0,False,MEMBER,https://github.com/requests/requests/issues/68771,,2024-09,"['Enhancement', 'Bug']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,69461,concat is slow on large data,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-27 01:00:00+00:00,2024-09-30T01:00:00Z,2024-09-30 01:00:00+00:00,4,False,NONE,https://github.com/numpy/numpy/issues/69461,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,68026,Unexpected read_csv behavior with NaN,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-27 13:00:00+00:00,2024-10-05T13:00:00Z,2024-10-05 13:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68026,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,numpy/numpy,68060,CI failure on Windows,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintenance']",closed,completed,2024-09-27 13:00:00+00:00,2024-10-11T13:00:00Z,2024-10-11 13:00:00+00:00,4,False,MEMBER,https://github.com/numpy/numpy/issues/68060,,2024-09,"['Enhancement', 'Maintenance']",2,0,0,0,0,0,0,feature
+github,requests/requests,68623,Add parameter to groupby,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Question']",closed,completed,2024-09-27 15:00:00+00:00,2024-10-10T15:00:00Z,2024-10-10 15:00:00+00:00,12,False,MEMBER,https://github.com/requests/requests/issues/68623,,2024-09,"['Documentation', 'Question']",2,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,69978,Memory leak in heatmap,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-28 05:00:00+00:00,2024-10-15T05:00:00Z,2024-10-15 05:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69978,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,matplotlib/matplotlib,68119,Memory leak in scatter,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Bug']",closed,completed,2024-09-28 06:00:00+00:00,2024-10-26T06:00:00Z,2024-10-26 06:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68119,matplotlib,2024-09,"['Bug', 'Bug']",2,50,130,121291,1,177,54,bug
+github,pandas-dev/pandas,68157,Crash in merge when passing None,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Typing', 'Enhancement']",closed,completed,2024-09-28 07:00:00+00:00,2024-09-29T07:00:00Z,2024-09-29 07:00:00+00:00,11,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68157,pandas,2024-09,"['Typing', 'Enhancement']",2,37,96,100905,10,29,8,feature
+github,scikit-learn/scikit-learn,68402,Crash in scale when passing None,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-09-28 08:00:00+00:00,2024-10-05T08:00:00Z,2024-10-05 08:00:00+00:00,12,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68402,scikit-learn,2024-09,['Documentation'],1,49,128,137462,1,9,2,docs
+github,pandas-dev/pandas,69042,CI failure on Windows,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-09-28 14:00:00+00:00,2024-10-02T14:00:00Z,2024-10-02 14:00:00+00:00,2,False,NONE,https://github.com/pandas-dev/pandas/issues/69042,pandas,2024-09,['Bug'],1,37,96,100905,10,29,8,bug
+github,numpy/numpy,69040,TypeError in groupby,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-28 19:00:00+00:00,2024-10-12T19:00:00Z,2024-10-12 19:00:00+00:00,1,False,MEMBER,https://github.com/numpy/numpy/issues/69040,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,68344,Regression in concat since 1.0,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-09-29 06:00:00+00:00,,2024-09-29 06:00:00+00:00,11,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68344,matplotlib,2024-09,['Enhancement'],1,50,130,121291,1,177,54,feature
+github,matplotlib/matplotlib,68806,Docstring missing for load,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-09-29 11:00:00+00:00,2024-10-22T11:00:00Z,2024-10-22 11:00:00+00:00,5,False,NONE,https://github.com/matplotlib/matplotlib/issues/68806,matplotlib,2024-09,['Maintenance'],1,50,130,121291,1,177,54,maintenance
+github,pandas-dev/pandas,69268,CI failure on Windows,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-29 14:00:00+00:00,2024-10-12T14:00:00Z,2024-10-12 14:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69268,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,requests/requests,68981,cluster uses too much memory,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-09-30 14:00:00+00:00,2024-10-24T14:00:00Z,2024-10-24 14:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68981,,2024-09,['Enhancement'],1,0,0,0,0,0,0,feature
+github,pandas-dev/pandas,68854,Refactor plot internals,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-09-30 23:00:00+00:00,2024-10-03T23:00:00Z,2024-10-03 23:00:00+00:00,1,False,NONE,https://github.com/pandas-dev/pandas/issues/68854,pandas,2024-09,['Docs'],1,37,96,100905,10,29,8,docs
+github,requests/requests,68260,Support for save in new API,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-09-30 23:00:00+00:00,2024-10-20T23:00:00Z,2024-10-20 23:00:00+00:00,3,False,MEMBER,https://github.com/requests/requests/issues/68260,,2024-09,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,69153,Fix typo in docs,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-09-30 23:00:00+00:00,2024-10-24T23:00:00Z,2024-10-24 23:00:00+00:00,1,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69153,pandas,2024-09,['CI'],1,37,96,100905,10,29,8,maintenance
+github,pandas-dev/pandas,69443,Memory leak in heatmap,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],open,,2024-10-01 04:00:00+00:00,,2024-10-01 04:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69443,pandas,2024-10,['CI'],1,38,89,97534,16,96,41,maintenance
+github,scikit-learn/scikit-learn,68663,load uses too much memory,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-10-01 20:00:00+00:00,,2024-10-01 20:00:00+00:00,3,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68663,scikit-learn,2024-10,['Performance'],1,40,80,97960,1,1,0,performance
+github,numpy/numpy,68967,Tutorial example outdated,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Enhancement']",open,,2024-10-02 07:00:00+00:00,,2024-10-02 07:00:00+00:00,4,False,MEMBER,https://github.com/numpy/numpy/issues/68967,,2024-10,"['Performance', 'Enhancement']",2,0,0,0,0,0,0,performance
+github,requests/requests,69619,CI failure on Windows,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Question']",open,,2024-10-02 17:00:00+00:00,,2024-10-02 17:00:00+00:00,6,False,MEMBER,https://github.com/requests/requests/issues/69619,,2024-10,"['Bug', 'Question']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68108,Crash in heatmap when passing None,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-10-02 19:00:00+00:00,2024-10-24T19:00:00Z,2024-10-24 19:00:00+00:00,2,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68108,pandas,2024-10,['CI'],1,38,89,97534,16,96,41,maintenance
+github,requests/requests,69599,Add parameter to heatmap,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-10-03 00:00:00+00:00,,2024-10-03 00:00:00+00:00,13,False,MEMBER,https://github.com/requests/requests/issues/69599,,2024-10,['Documentation'],1,0,0,0,0,0,0,docs
+github,pandas-dev/pandas,68882,RFC: concat API redesign,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-10-03 07:00:00+00:00,2024-10-05T07:00:00Z,2024-10-05 07:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68882,pandas,2024-10,['Docs'],1,38,89,97534,16,96,41,docs
+github,pandas-dev/pandas,69566,Support for scale in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-03 08:00:00+00:00,2024-10-08T08:00:00Z,2024-10-08 08:00:00+00:00,5,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69566,pandas,2024-10,['Performance'],1,38,89,97534,16,96,41,performance
+github,matplotlib/matplotlib,69783,TypeError in load,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-03 10:00:00+00:00,2024-10-27T10:00:00Z,2024-10-27 10:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69783,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,pandas-dev/pandas,68827,Memory leak in scale,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-03 11:00:00+00:00,,2024-10-03 11:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68827,pandas,2024-10,['Bug'],1,38,89,97534,16,96,41,bug
+github,requests/requests,68065,Support for cluster in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Question']",open,,2024-10-03 12:00:00+00:00,,2024-10-03 12:00:00+00:00,9,False,MEMBER,https://github.com/requests/requests/issues/68065,,2024-10,"['Bug', 'Question']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69378,Unexpected heatmap behavior with NaN,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintainer', 'Documentation']",closed,completed,2024-10-03 17:00:00+00:00,2024-10-28T17:00:00Z,2024-10-28 17:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69378,scikit-learn,2024-10,"['Maintainer', 'Documentation']",2,40,80,97960,1,1,0,docs
+github,numpy/numpy,69466,Fix typo in docs,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-03 18:00:00+00:00,2024-10-05T18:00:00Z,2024-10-05 18:00:00+00:00,10,False,MEMBER,https://github.com/numpy/numpy/issues/69466,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69808,Docstring missing for groupby,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-10-04 01:00:00+00:00,,2024-10-04 01:00:00+00:00,15,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69808,scikit-learn,2024-10,['Documentation'],1,40,80,97960,1,1,0,docs
+github,pandas-dev/pandas,68745,Optimize fit for groupby,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-04 07:00:00+00:00,,2024-10-04 07:00:00+00:00,11,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68745,pandas,2024-10,['Bug'],1,38,89,97534,16,96,41,bug
+github,pandas-dev/pandas,68330,Add parameter to concat,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-04 10:00:00+00:00,2024-10-24T10:00:00Z,2024-10-24 10:00:00+00:00,8,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68330,pandas,2024-10,['Bug'],1,38,89,97534,16,96,41,bug
+github,matplotlib/matplotlib,68378,Docstring missing for scale,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],closed,completed,2024-10-04 17:00:00+00:00,2024-10-21T17:00:00Z,2024-10-21 17:00:00+00:00,7,False,NONE,https://github.com/matplotlib/matplotlib/issues/68378,matplotlib,2024-10,['CI'],1,46,107,106840,1,1,0,maintenance
+github,numpy/numpy,68674,Unexpected cluster behavior with NaN,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-05 01:00:00+00:00,2024-10-24T01:00:00Z,2024-10-24 01:00:00+00:00,8,False,MEMBER,https://github.com/numpy/numpy/issues/68674,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,68097,Add parameter to parse,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-05 10:00:00+00:00,,2024-10-05 10:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68097,scikit-learn,2024-10,['Bug'],1,40,80,97960,1,1,0,bug
+github,requests/requests,69612,transform uses too much memory,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-05 17:00:00+00:00,2024-10-30T17:00:00Z,2024-10-30 17:00:00+00:00,11,False,NONE,https://github.com/requests/requests/issues/69612,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,numpy/numpy,69971,Tutorial example outdated,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",open,,2024-10-06 01:00:00+00:00,,2024-10-06 01:00:00+00:00,4,False,NONE,https://github.com/numpy/numpy/issues/69971,,2024-10,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,numpy/numpy,69022,Tutorial example outdated,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Performance']",closed,completed,2024-10-06 05:00:00+00:00,2024-11-04T05:00:00Z,2024-11-04 05:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69022,,2024-10,"['Bug', 'Performance']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69033,Support for heatmap in new API,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-06 08:00:00+00:00,2024-10-15T08:00:00Z,2024-10-15 08:00:00+00:00,14,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69033,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,numpy/numpy,69633,RFC: parse API redesign,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-10-06 23:00:00+00:00,2024-10-31T23:00:00Z,2024-10-31 23:00:00+00:00,6,False,NONE,https://github.com/numpy/numpy/issues/69633,,2024-10,['Documentation'],1,0,0,0,0,0,0,docs
+github,requests/requests,69094,Tutorial example outdated,"### Problem
+When I call `merge()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-10-07 02:00:00+00:00,2024-10-22T02:00:00Z,2024-10-22 02:00:00+00:00,5,False,NONE,https://github.com/requests/requests/issues/69094,,2024-10,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,68930,Fix typo in docs,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-10-07 13:00:00+00:00,2024-10-17T13:00:00Z,2024-10-17 13:00:00+00:00,13,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68930,scikit-learn,2024-10,['Enhancement'],1,40,80,97960,1,1,0,feature
+github,pandas-dev/pandas,69333,Support for merge in new API,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Typing', 'Bug']",closed,completed,2024-10-07 19:00:00+00:00,2024-10-20T19:00:00Z,2024-10-20 19:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69333,pandas,2024-10,"['Typing', 'Bug']",2,38,89,97534,16,96,41,bug
+github,matplotlib/matplotlib,69126,Tutorial example outdated,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-08 08:00:00+00:00,,2024-10-08 08:00:00+00:00,9,False,NONE,https://github.com/matplotlib/matplotlib/issues/69126,matplotlib,2024-10,['Bug'],1,46,107,106840,1,1,0,bug
+github,scikit-learn/scikit-learn,68713,Unexpected fit behavior with NaN,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-10-08 08:00:00+00:00,2024-10-24T08:00:00Z,2024-10-24 08:00:00+00:00,15,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68713,scikit-learn,2024-10,['Documentation'],1,40,80,97960,1,1,0,docs
+github,matplotlib/matplotlib,68198,plot is slow on large data,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Maintenance']",closed,completed,2024-10-08 11:00:00+00:00,2024-10-15T11:00:00Z,2024-10-15 11:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/68198,matplotlib,2024-10,"['Bug', 'Maintenance']",2,46,107,106840,1,1,0,bug
+github,numpy/numpy,69541,Support for cluster in new API,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-10-08 12:00:00+00:00,2024-10-30T12:00:00Z,2024-10-30 12:00:00+00:00,14,False,NONE,https://github.com/numpy/numpy/issues/69541,,2024-10,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,68642,Memory leak in plot,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Performance']",closed,completed,2024-10-08 12:00:00+00:00,2024-10-15T12:00:00Z,2024-10-15 12:00:00+00:00,8,False,NONE,https://github.com/matplotlib/matplotlib/issues/68642,matplotlib,2024-10,"['Enhancement', 'Performance']",2,46,107,106840,1,1,0,performance
+github,scikit-learn/scikit-learn,68009,Crash in groupby when passing None,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-08 12:00:00+00:00,2024-10-21T12:00:00Z,2024-10-21 12:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68009,scikit-learn,2024-10,['Performance'],1,40,80,97960,1,1,0,performance
+github,numpy/numpy,69555,Support for cluster in new API,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-10-08 16:00:00+00:00,2024-10-24T16:00:00Z,2024-10-24 16:00:00+00:00,9,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/69555,,2024-10,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,68396,Regression in load since 1.0,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-10-09 02:00:00+00:00,,2024-10-09 02:00:00+00:00,8,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68396,matplotlib,2024-10,['Documentation'],1,46,107,106840,1,1,0,docs
+github,pandas-dev/pandas,68343,transform uses too much memory,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-09 03:00:00+00:00,2024-10-31T03:00:00Z,2024-10-31 03:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68343,pandas,2024-10,['Performance'],1,38,89,97534,16,96,41,performance
+github,requests/requests,68700,Crash in plot when passing None,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-09 15:00:00+00:00,2024-10-20T15:00:00Z,2024-10-20 15:00:00+00:00,12,False,MEMBER,https://github.com/requests/requests/issues/68700,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69062,Unexpected transform behavior with NaN,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-09 20:00:00+00:00,2024-11-02T20:00:00Z,2024-11-02 20:00:00+00:00,15,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69062,scikit-learn,2024-10,['Bug'],1,40,80,97960,1,1,0,bug
+github,pandas-dev/pandas,69844,scatter uses too much memory,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Docs', 'Typing']",closed,completed,2024-10-09 20:00:00+00:00,2024-11-03T20:00:00Z,2024-11-03 20:00:00+00:00,13,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69844,pandas,2024-10,"['Docs', 'Typing']",2,38,89,97534,16,96,41,docs
+github,requests/requests,69973,Crash in cluster when passing None,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Bug']",closed,completed,2024-10-10 04:00:00+00:00,2024-10-30T04:00:00Z,2024-10-30 04:00:00+00:00,10,False,CONTRIBUTOR,https://github.com/requests/requests/issues/69973,,2024-10,"['Documentation', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69549,Unexpected concat behavior with NaN,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-10-10 05:00:00+00:00,2024-10-15T05:00:00Z,2024-10-15 05:00:00+00:00,9,False,NONE,https://github.com/matplotlib/matplotlib/issues/69549,matplotlib,2024-10,['Maintenance'],1,46,107,106840,1,1,0,maintenance
+github,numpy/numpy,69642,RFC: fit API redesign,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Bug']",open,,2024-10-10 13:00:00+00:00,,2024-10-10 13:00:00+00:00,5,False,MEMBER,https://github.com/numpy/numpy/issues/69642,,2024-10,"['Performance', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69078,TypeError in heatmap,"### Problem
+When I call `groupby()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-10 19:00:00+00:00,2024-10-24T19:00:00Z,2024-10-24 19:00:00+00:00,9,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69078,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,pandas-dev/pandas,68555,Regression in concat since 1.0,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Typing', 'CI']",closed,completed,2024-10-11 19:00:00+00:00,2024-11-10T19:00:00Z,2024-11-10 19:00:00+00:00,5,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68555,pandas,2024-10,"['Typing', 'CI']",2,38,89,97534,16,96,41,maintenance
+github,pandas-dev/pandas,69768,Regression in transform since 1.0,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-10-12 18:00:00+00:00,2024-10-20T18:00:00Z,2024-10-20 18:00:00+00:00,11,False,NONE,https://github.com/pandas-dev/pandas/issues/69768,pandas,2024-10,['Maintenance'],1,38,89,97534,16,96,41,maintenance
+github,numpy/numpy,69377,Optimize heatmap for groupby,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Enhancement']",open,,2024-10-12 21:00:00+00:00,,2024-10-12 21:00:00+00:00,5,False,NONE,https://github.com/numpy/numpy/issues/69377,,2024-10,"['Performance', 'Enhancement']",2,0,0,0,0,0,0,performance
+github,numpy/numpy,68086,TypeError in read_csv,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-10-13 03:00:00+00:00,,2024-10-13 03:00:00+00:00,12,False,NONE,https://github.com/numpy/numpy/issues/68086,,2024-10,['Performance'],1,0,0,0,0,0,0,performance
+github,pandas-dev/pandas,68926,Fix typo in docs,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-13 07:00:00+00:00,2024-10-14T07:00:00Z,2024-10-14 07:00:00+00:00,6,False,NONE,https://github.com/pandas-dev/pandas/issues/68926,pandas,2024-10,['Bug'],1,38,89,97534,16,96,41,bug
+github,requests/requests,68539,TypeError in cluster,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Bug']",closed,completed,2024-10-13 15:00:00+00:00,2024-11-03T15:00:00Z,2024-11-03 15:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68539,,2024-10,"['Bug', 'Bug']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,69588,Add parameter to cluster,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-13 18:00:00+00:00,2024-11-09T18:00:00Z,2024-11-09 18:00:00+00:00,7,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69588,pandas,2024-10,['Bug'],1,38,89,97534,16,96,41,bug
+github,pandas-dev/pandas,68209,Refactor concat internals,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-10-13 18:00:00+00:00,,2024-10-13 18:00:00+00:00,12,False,NONE,https://github.com/pandas-dev/pandas/issues/68209,pandas,2024-10,['Maintenance'],1,38,89,97534,16,96,41,maintenance
+github,numpy/numpy,68400,RFC: concat API redesign,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Bug']",closed,completed,2024-10-14 00:00:00+00:00,2024-11-05T00:00:00Z,2024-11-05 00:00:00+00:00,6,False,MEMBER,https://github.com/numpy/numpy/issues/68400,,2024-10,"['Performance', 'Bug']",2,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69905,TypeError in heatmap,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-14 10:00:00+00:00,,2024-10-14 10:00:00+00:00,2,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69905,matplotlib,2024-10,['Bug'],1,46,107,106840,1,1,0,bug
+github,matplotlib/matplotlib,69799,CI failure on Windows,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],open,,2024-10-14 13:00:00+00:00,,2024-10-14 13:00:00+00:00,4,False,NONE,https://github.com/matplotlib/matplotlib/issues/69799,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,scikit-learn/scikit-learn,69562,RFC: merge API redesign,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-10-14 13:00:00+00:00,2024-10-20T13:00:00Z,2024-10-20 13:00:00+00:00,12,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69562,scikit-learn,2024-10,['Enhancement'],1,40,80,97960,1,1,0,feature
+github,requests/requests,69638,Support for parse in new API,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-14 15:00:00+00:00,2024-11-05T15:00:00Z,2024-11-05 15:00:00+00:00,13,False,MEMBER,https://github.com/requests/requests/issues/69638,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,numpy/numpy,69083,load uses too much memory,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-14 19:00:00+00:00,2024-11-07T19:00:00Z,2024-11-07 19:00:00+00:00,4,False,NONE,https://github.com/numpy/numpy/issues/69083,,2024-10,['Performance'],1,0,0,0,0,0,0,performance
+github,requests/requests,69676,Support for load in new API,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",closed,completed,2024-10-14 20:00:00+00:00,2024-10-24T20:00:00Z,2024-10-24 20:00:00+00:00,3,False,NONE,https://github.com/requests/requests/issues/69676,,2024-10,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,pandas-dev/pandas,68309,Regression in read_csv since 1.0,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-10-14 21:00:00+00:00,2024-10-22T21:00:00Z,2024-10-22 21:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68309,pandas,2024-10,['Enhancement'],1,38,89,97534,16,96,41,feature
+github,numpy/numpy,68660,Add parameter to plot,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Maintenance']",closed,completed,2024-10-15 00:00:00+00:00,2024-10-27T00:00:00Z,2024-10-27 00:00:00+00:00,13,False,CONTRIBUTOR,https://github.com/numpy/numpy/issues/68660,,2024-10,"['Enhancement', 'Maintenance']",2,0,0,0,0,0,0,feature
+github,matplotlib/matplotlib,69975,CI failure on Windows,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-15 03:00:00+00:00,2024-10-22T03:00:00Z,2024-10-22 03:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69975,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,pandas-dev/pandas,69464,RFC: parse API redesign,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],closed,completed,2024-10-15 08:00:00+00:00,2024-10-31T08:00:00Z,2024-10-31 08:00:00+00:00,5,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69464,pandas,2024-10,['Docs'],1,38,89,97534,16,96,41,docs
+github,requests/requests,69009,fit is slow on large data,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],closed,completed,2024-10-15 10:00:00+00:00,2024-11-12T10:00:00Z,2024-11-12 10:00:00+00:00,4,False,NONE,https://github.com/requests/requests/issues/69009,,2024-10,['Documentation'],1,0,0,0,0,0,0,docs
+github,matplotlib/matplotlib,69119,CI failure on Windows,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Documentation'],open,,2024-10-15 14:00:00+00:00,,2024-10-15 14:00:00+00:00,10,False,NONE,https://github.com/matplotlib/matplotlib/issues/69119,matplotlib,2024-10,['Documentation'],1,46,107,106840,1,1,0,docs
+github,numpy/numpy,68832,Regression in save since 1.0,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],open,,2024-10-16 02:00:00+00:00,,2024-10-16 02:00:00+00:00,3,False,MEMBER,https://github.com/numpy/numpy/issues/68832,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,requests/requests,68646,Tutorial example outdated,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-10-16 06:00:00+00:00,2024-10-26T06:00:00Z,2024-10-26 06:00:00+00:00,10,False,MEMBER,https://github.com/requests/requests/issues/68646,,2024-10,['Enhancement'],1,0,0,0,0,0,0,feature
+github,scikit-learn/scikit-learn,68134,Regression in groupby since 1.0,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Documentation']",open,,2024-10-16 06:00:00+00:00,,2024-10-16 06:00:00+00:00,9,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68134,scikit-learn,2024-10,"['Documentation', 'Documentation']",2,40,80,97960,1,1,0,docs
+github,scikit-learn/scikit-learn,68908,Unexpected parse behavior with NaN,"### Problem
+When I call `transform()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Documentation', 'Enhancement']",closed,completed,2024-10-16 10:00:00+00:00,2024-11-12T10:00:00Z,2024-11-12 10:00:00+00:00,8,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/68908,scikit-learn,2024-10,"['Documentation', 'Enhancement']",2,40,80,97960,1,1,0,docs
+github,pandas-dev/pandas,68300,Add parameter to heatmap,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Docs'],open,,2024-10-16 11:00:00+00:00,,2024-10-16 11:00:00+00:00,0,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68300,pandas,2024-10,['Docs'],1,38,89,97534,16,96,41,docs
+github,pandas-dev/pandas,68833,Add parameter to cluster,"### Problem
+When I call `scatter()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-10-16 13:00:00+00:00,,2024-10-16 13:00:00+00:00,10,False,MEMBER,https://github.com/pandas-dev/pandas/issues/68833,pandas,2024-10,['Maintenance'],1,38,89,97534,16,96,41,maintenance
+github,pandas-dev/pandas,69018,Crash in merge when passing None,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Maintenance', 'Docs']",closed,completed,2024-10-16 15:00:00+00:00,2024-11-13T15:00:00Z,2024-11-13 15:00:00+00:00,3,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69018,pandas,2024-10,"['Maintenance', 'Docs']",2,38,89,97534,16,96,41,docs
+github,pandas-dev/pandas,68033,normalize is slow on large data,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-10-16 15:00:00+00:00,,2024-10-16 15:00:00+00:00,4,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/68033,pandas,2024-10,['Maintenance'],1,38,89,97534,16,96,41,maintenance
+github,matplotlib/matplotlib,69747,Regression in merge since 1.0,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-10-16 15:00:00+00:00,,2024-10-16 15:00:00+00:00,1,False,CONTRIBUTOR,https://github.com/matplotlib/matplotlib/issues/69747,matplotlib,2024-10,['Maintenance'],1,46,107,106840,1,1,0,maintenance
+github,numpy/numpy,68614,read_csv uses too much memory,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],closed,completed,2024-10-16 16:00:00+00:00,2024-10-21T16:00:00Z,2024-10-21 16:00:00+00:00,12,False,NONE,https://github.com/numpy/numpy/issues/68614,,2024-10,['Maintenance'],1,0,0,0,0,0,0,maintenance
+github,pandas-dev/pandas,69299,normalize is slow on large data,"### Problem
+When I call `save()` with certain inputs, it fails.
+
+### Expected
+It should work.",['CI'],open,,2024-10-16 22:00:00+00:00,,2024-10-16 22:00:00+00:00,7,False,NONE,https://github.com/pandas-dev/pandas/issues/69299,pandas,2024-10,['CI'],1,38,89,97534,16,96,41,maintenance
+github,pandas-dev/pandas,69756,Memory leak in concat,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],open,,2024-10-16 23:00:00+00:00,,2024-10-16 23:00:00+00:00,3,False,MEMBER,https://github.com/pandas-dev/pandas/issues/69756,pandas,2024-10,['Enhancement'],1,38,89,97534,16,96,41,feature
+github,matplotlib/matplotlib,69409,Optimize normalize for groupby,"### Problem
+When I call `heatmap()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Maintenance'],open,,2024-10-16 23:00:00+00:00,,2024-10-16 23:00:00+00:00,10,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/69409,matplotlib,2024-10,['Maintenance'],1,46,107,106840,1,1,0,maintenance
+github,scikit-learn/scikit-learn,68934,Unexpected load behavior with NaN,"### Problem
+When I call `concat()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-17 07:00:00+00:00,2024-11-02T07:00:00Z,2024-11-02 07:00:00+00:00,13,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/68934,scikit-learn,2024-10,['Performance'],1,40,80,97960,1,1,0,performance
+github,matplotlib/matplotlib,68861,Unexpected merge behavior with NaN,"### Problem
+When I call `fit()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-17 08:00:00+00:00,2024-11-11T08:00:00Z,2024-11-11 08:00:00+00:00,4,False,MEMBER,https://github.com/matplotlib/matplotlib/issues/68861,matplotlib,2024-10,['Performance'],1,46,107,106840,1,1,0,performance
+github,requests/requests,69468,Memory leak in load,"### Problem
+When I call `plot()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Enhancement', 'Bug']",open,,2024-10-17 15:00:00+00:00,,2024-10-17 15:00:00+00:00,15,False,MEMBER,https://github.com/requests/requests/issues/69468,,2024-10,"['Enhancement', 'Bug']",2,0,0,0,0,0,0,bug
+github,requests/requests,69977,TypeError in groupby,"### Problem
+When I call `load()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-18 07:00:00+00:00,2024-10-20T07:00:00Z,2024-10-20 07:00:00+00:00,2,False,NONE,https://github.com/requests/requests/issues/69977,,2024-10,['Bug'],1,0,0,0,0,0,0,bug
+github,matplotlib/matplotlib,69150,Optimize transform for groupby,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Bug'],closed,completed,2024-10-18 12:00:00+00:00,2024-10-28T12:00:00Z,2024-10-28 12:00:00+00:00,1,False,NONE,https://github.com/matplotlib/matplotlib/issues/69150,matplotlib,2024-10,['Bug'],1,46,107,106840,1,1,0,bug
+github,pandas-dev/pandas,69668,CI failure on Windows,"### Problem
+When I call `parse()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Enhancement'],closed,completed,2024-10-18 14:00:00+00:00,2024-11-15T14:00:00Z,2024-11-15 14:00:00+00:00,5,False,CONTRIBUTOR,https://github.com/pandas-dev/pandas/issues/69668,pandas,2024-10,['Enhancement'],1,38,89,97534,16,96,41,feature
+github,scikit-learn/scikit-learn,69944,Add parameter to concat,"### Problem
+When I call `read_csv()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Performance']",closed,completed,2024-10-18 19:00:00+00:00,2024-10-29T19:00:00Z,2024-10-29 19:00:00+00:00,15,False,NONE,https://github.com/scikit-learn/scikit-learn/issues/69944,scikit-learn,2024-10,"['Performance', 'Performance']",2,40,80,97960,1,1,0,performance
+github,requests/requests,68497,Regression in load since 1.0,"### Problem
+When I call `scale()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Bug', 'Enhancement']",open,,2024-10-18 19:00:00+00:00,,2024-10-18 19:00:00+00:00,6,False,CONTRIBUTOR,https://github.com/requests/requests/issues/68497,,2024-10,"['Bug', 'Enhancement']",2,0,0,0,0,0,0,bug
+github,scikit-learn/scikit-learn,69349,Regression in fit since 1.0,"### Problem
+When I call `cluster()` with certain inputs, it fails.
+
+### Expected
+It should work.",['Performance'],closed,completed,2024-10-19 07:00:00+00:00,2024-10-20T07:00:00Z,2024-10-20 07:00:00+00:00,7,False,CONTRIBUTOR,https://github.com/scikit-learn/scikit-learn/issues/69349,scikit-learn,2024-10,['Performance'],1,40,80,97960,1,1,0,performance
+github,scikit-learn/scikit-learn,68874,plot is slow on large data,"### Problem
+When I call `normalize()` with certain inputs, it fails.
+
+### Expected
+It should work.","['Performance', 'Bug']",closed,completed,2024-10-19 09:00:00+00:00,2024-10-25T09:00:00Z,2024-10-25 09:00:00+00:00,12,False,MEMBER,https://github.com/scikit-learn/scikit-learn/issues/68874,scikit-learn,2024-10,"['Performance', 'Bug']",2,40,80,97960,1,1,0,bug
